@@ -301,27 +301,36 @@ Jumio.Preloader.shared.delegate = {your delegate}
 
 ## Initialization
 
-Your OAuth2 credentials are constructed using your previous API token as the Client ID and your previous API secret as the Client secret. You can view and manage your Client ID and secret in the Jumio Portal under:
+Your OAuth2 credentials are constructed using your previous API token as the Client ID and your previous API secret as the Client secret. You can manage your Client ID and secret in the Jumio Portal under:
 
 - **Settings > API credentials > OAuth2 Clients**
 
-Client ID and Client secret are used to generate an OAuth2 access token. OAuth2 has to be activated for your account. Contact your Jumio Account Manager for activation. Send a workflow request using the acquired OAuth2 access token to receive the SDK token necessary to initialize the Jumio SDK. For more details, please refer to [Authentication and Encryption](../README.md#authentication-and-encryption).
+⚠️&nbsp;__Security requirement: keep credentials off the device__  
+Your Client ID, Client secret, and any legacy API token and API secret must __NEVER__ be embedded in, bundled with, sent, or stored in your mobile app. This includes source code, configuration files, resources, and build settings. Credentials in a published app can be extracted, even if obfuscated. Use them only on your server. The app must only ever receive the SDK transaction token.
+
+### How initialization works
+
+1. Your app requests a new verification session from your backend. Authenticate this request as you would do for any other call to your backend.
+2. Your backend uses the Client ID and Client secret to generate an OAuth2 access token. 
+3. Your backend sends a workflow request using the OAuth2 access token and receives the SDK transaction token. For more details, please refer to Authentication and Encryption.
+4. Your backend returns only the SDK transaction token to the app.
+5. Your app initializes the Jumio SDK with the SDK transaction token.
 
 ```
 sdk = Jumio.SDK()
-sdk.token = "YOUR_SDK_TOKEN"
+sdk.token = sdkTokenFromYourBackend   // obtained at runtime, NEVER HARDCODED
 sdk.dataCenter = jumioDataCenter
 ```
 
-Make sure that your SDK token is correct. If it isn't, an exception will be thrown. Then provide a reference to identify the scans in your reports (max. 100 characters or `null`). Data center is set to `JumioDataCenter.US` by default. If your customer account is in the EU data center, use `JumioDataCenter.EU` instead. Alternatively, use `JumioDataCenter.SG` for Singapore.
+Make sure that your SDK token is correct. If it isn't, an exception will be thrown. Data center is set to `JumioDataCenter.US` by default. If your customer account is in the EU data center, use `JumioDataCenter.EU` instead. Alternatively, use `JumioDataCenter.SG` for Singapore.
 
-⚠️&nbsp;&nbsp;**Note:** We strongly recommend storing all credentials outside of your app! We suggest loading them during runtime from your server-side implementation.
-
-Make sure initialization and presentation are timely within one minute. On iPads, the presentation style `UIModalPresentationFormSheet` is default and mandatory.
+Request the SDK token immediately before starting the SDK, request a new one for each verification, and do not persist it on the device. Make sure initialization and presentation are timely within one minute. On iPads, the presentation style `UIModalPresentationFormSheet` is default and mandatory.
 
 ```
 self.present(jumioViewController, animated: true, completion: nil)
 ```
+
+⚠️&nbsp;__Already shipped credentials in an app?__ Treat them as compromised. Rotate them and release an updated app version that retrieves the SDK transaction token from your backend. Contact your Jumio Account Manager if you need help.
 
 ## Configuration
 
