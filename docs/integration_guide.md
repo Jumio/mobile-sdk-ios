@@ -291,7 +291,6 @@ self.present(jumioViewController, animated: true, completion: nil)
 ```
 
 ⚠️&nbsp;__Already shipped credentials in an app?__ Treat them as compromised. Rotate them and release an updated app version that retrieves the SDK transaction token from your backend. Contact your Jumio Account Manager if you need help.
-```
 
 ## Configuration
 
