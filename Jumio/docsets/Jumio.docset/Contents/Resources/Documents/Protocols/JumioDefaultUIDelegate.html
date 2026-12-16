@@ -21,7 +21,7 @@
     <header class="header">
       <p class="header-col header-col--primary">
         <a class="header-link" href="../index.html">
-          Jumio 4.19.0 Docs
+          Jumio 4.20.0 Docs
         </a>
         
       </p>
@@ -91,6 +91,9 @@
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Protocols.html#/s:5Jumio0A8DocumentP">JumioDocument</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Protocols/JumioLocationDelegate.html">JumioLocationDelegate</a>
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Protocols/JumioPreloaderDelegate.html">JumioPreloaderDelegate</a>
@@ -186,6 +189,9 @@
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Structs/Jumio/LegalStatement.html">– LegalStatement</a>
+              </li>
+              <li class="nav-group-task">
+                <a class="nav-group-task-link" href="../Structs/Jumio/LocationError.html">– LocationError</a>
               </li>
               <li class="nav-group-task">
                 <a class="nav-group-task-link" href="../Structs/Jumio/LookupResult.html">– LookupResult</a>
@@ -295,6 +301,77 @@
                               <td>
                                 <div>
                                   <p><code><a href="../Structs/Jumio/Result.html">Jumio.Result</a></code> instance</p>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </section>
+                  </div>
+                </li>
+                <li class="item">
+                  <div>
+                    <code>
+                    <a name="/s:5Jumio0A17DefaultUIDelegateP5jumio3sdk12logicalErroryA2AV3SDKC_AG07LogicalG0OtF"></a>
+                    <a name="//apple_ref/swift/Method/jumio(sdk:logicalError:)" class="dashAnchor"></a>
+                    <a class="token" href="#/s:5Jumio0A17DefaultUIDelegateP5jumio3sdk12logicalErroryA2AV3SDKC_AG07LogicalG0OtF">jumio(sdk:<wbr>logicalError:<wbr>)</a>
+                    </code>
+                      <span class="declaration-note">
+                        Default implementation
+                      </span>
+                  </div>
+                  <div class="height-container">
+                    <div class="pointer-container"></div>
+                    <section class="section">
+                      <div class="pointer"></div>
+                      <div class="abstract">
+                        <p>Called when a logical error occurs during the default UI flow</p>
+<div class="aside aside-note">
+    <p class="aside-title">Note</p>
+    Implementing this is optional. A default empty implementation is provided.
+
+</div>
+
+                      </div>
+                      <h4>Default Implementation</h4>
+                      <div class="default_impl abstract">
+                        
+                      </div>
+                      <div class="declaration">
+                        <h4>Declaration</h4>
+                        <div class="language">
+                          <p class="aside-title">Swift</p>
+                          <pre class="highlight swift"><code><span class="kd">@MainActor</span>
+<span class="kd">func</span> <span class="nf">jumio</span><span class="p">(</span><span class="nv">sdk</span><span class="p">:</span> <span class="kt"><a href="../Structs/Jumio.html">Jumio</a></span><span class="o">.</span><span class="kt">SDK</span><span class="p">,</span> <span class="nv">logicalError</span><span class="p">:</span> <span class="kt"><a href="../Structs/Jumio.html">Jumio</a></span><span class="o">.</span><span class="kt">LogicalError</span><span class="p">)</span></code></pre>
+
+                        </div>
+                      </div>
+                      <div>
+                        <h4>Parameters</h4>
+                        <table class="graybox">
+                          <tbody>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>sdk</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p><code><a href="../Structs/Jumio/SDK.html">Jumio.SDK</a></code> instance</p>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <code>
+                                <em>logicalError</em>
+                                </code>
+                              </td>
+                              <td>
+                                <div>
+                                  <p><code><a href="../Structs/Jumio/LogicalError.html">Jumio.LogicalError</a></code> instance</p>
                                 </div>
                               </td>
                             </tr>
