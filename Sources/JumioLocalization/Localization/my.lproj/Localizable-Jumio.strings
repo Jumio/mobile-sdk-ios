@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "ကင်မရာကို ပြောင်းရန်";
 "jumio_brazil_cnh_subtitle" = "အပ်လုဒ်တင်ခြင်းကို ဆက်လုပ်ရန် သင်သည် တရားဝင်အစိုးရအပလီကေးရှင်းမှ ဒစ်ဂျစ်တယ်ယာဉ်မောင်းလိုင်စင် PDF ကို ဒေါင်းလုဒ်လုပ်ထားကြောင်း သေချာပါစေ [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "CNH ဒစ်ဂျစ်တယ် PDF ကို အပ်လုဒ်တင်ရန်";
+"jumio_bsn_scan_capture_page" = "QR ကုဒ်ပါသော စာမျက်နှာကို ရိုက်ယူပါ";
+"jumio_bsn_scan_turn_page" = "QR ကုဒ် ပါသော စာမျက်နှာသို့ လှန်ပါ";
 "jumio_button_cancel" = "ပယ်ဖျက်ရန်";
 "jumio_button_continue" = "ရှေ့ဆက်မည်";
+"jumio_button_open_settings" = "ဆက်တင်များ ဖွင့်ရန်";
 "jumio_change_issuing_country" = "ထုတ်ပေးသည့်နိုင်ငံကို ပြောင်းပါ";
 "jumio_choose_file_location" = "ဖိုင်တည်နေရာကို ရွေးပါ";
+"jumio_consent_given" = "သဘောတူညီချက်ပေးပြီးပါပြီ";
+"jumio_consent_not_given" = "သဘောတူညီချက်မပေးထားပါ";
 "jumio_current_issuing_country" = "လက်ရှိထုတ်ပေးသည့်နိုင်ငံ: %@";
 "jumio_di_back_to_previous_step" = "သင့်ကို ယခင်အဆင့်သို့ ပြန်ပို့ပါမည်";
 "jumio_di_choose_digital_id" = "ဒစ်ဂျစ်တယ် ID ကိုရွေးပါ";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "ဓာတ်ပုံက အလင်းပြန်နေသည်";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "သင့်စာရွက်စာတမ်း၏ နောက်ဘက်ခြမ်းကို ဓာတ်ပုံရိုက်ကူးပါ";
 "jumio_error_instant_feedback_missing_back_title" = "သင့်စာရွက်စာတမ်း၏ နောက်ခြမ်း လိုနေသည်";
+"jumio_error_instant_feedback_missing_barcode_title" = "ဘားကုဒ်အပြည့်အစုံကို မြင်ရပြီး၊ ရှင်းလင်းကာ အလင်းပြန်မှုကင်းကြောင်း သေချာပါစေ။";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "သင့်စာရွက်စာတမ်း၏ ‌ရှေ့ခြမ်းကို ဓာတ်ပုံ ရိုက်ကူးပါ";
 "jumio_error_instant_feedback_missing_front_title" = "သင့်စာရွက်စာတမ်း၏ ရှေ့ခြမ်း လိုနေသည်";
 "jumio_error_instant_feedback_missing_part_doc_title" = "သင့်စာရွက်စာတမ်းဓာတ်ပုံတွင် အတည်ပြုရန်လိုအပ်သော အသေးစိတ်အချက်အလက်များကို မပြပါ";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "အလင်းများလွန်းသည်";
 "jumio_face_reject_title_too_dark" = "မှောင်လွန်းသည်";
 "jumio_face_reject_title_too_much_movement" = "လှုပ်ရှားမှု များလွန်းသည်";
+"jumio_geolocation_determine_your_current_location" = "အတည်ပြုရန်အတွက် သင့်လက်ရှိတည်နေရာကို ကျွန်ုပ်တို့သတ်မှတ်ရန် လိုအပ်ပါသည်။";
+"jumio_geolocation_error_header" = "တည်နေရာအသုံးပြုခွင့်ကို ခွင့်ပြုရန်";
+"jumio_geolocation_loaders" = "အတည်ပြုရန်ရည်ရွယ်ချက်များအတွက် သင့်လက်ရှိတည်နေရာကို ကျွန်ုပ်တို့သတ်မှတ်ရန်လိုအပ်ပါသည်...";
+"jumio_geolocation_settings" = "အတည်ပြုခြင်းကို ဆက်လုပ်ရန်၊ သင့်အက်ပ်ဆက်တင်များကိုဖွင့်ပြီး တည်နေရာအသုံးပြုခွင့်ကို ခွင့်ပြုပါ";
 "jumio_id_confirm_button_confirm" = "အတည်ပြုမည်";
 "jumio_id_confirm_paragraph" = "အသေးစိတ်အချက်အလက်များကို ရှင်းလင်းစွာမြင်ရပြီး ဖတ်၍ရကြောင်း သေချာပါစေ";
 "jumio_id_confirm_title" = "သင့်ဓာတ်ပုံကို အတည်ပြုပါ";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "ရိုက်ကူးထားသည်";
 "jumio_id_scan_prompt_center_id" = "သင့်စာရွက်စာတမ်းကို အလယ်တွင်ထားပါ";
 "jumio_id_scan_prompt_flip_to_back" = "နောက်ခြမ်းသို့ လှန်ပါ";
+"jumio_id_scan_prompt_hold_parallel" = "မှတ်ပုံတင်ကို ပြိုင်လျက်ထားပါ";
 "jumio_id_scan_prompt_hold_still" = "ငြိမ်ငြိမ်ကိုင်ထားပါ...";
 "jumio_id_scan_prompt_hold_straight" = "တည့်တည့်ကိုင်ထားပါ";
 "jumio_id_scan_prompt_move_closer" = "အနီးကို ရွှေ့ပါ";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "ထပ်မံ ကြိုးစားကြည့်ပါ";
 "jumio_id_scan_tips_focusing" = "ဓာတ်ပုံသည် ဆုံချက်ဝင်ကြောင်း သေချာပါစေ";
 "jumio_id_scan_tips_glare" = "အလင်းပြန်ခြင်းနှင့် အလင်းစူးခြင်း မဖြစ်ပါစေနှင့်";
+"jumio_id_scan_tips_hold_parallel" = "သင့် ID ကို ကင်မရာနှင့် အပြိုင်ထားပါ";
 "jumio_id_scan_tips_lighting" = "အမှောင်ထဲတွင် ဓာတ်ပုံမရိုက်ပါနှင့်";
 "jumio_id_scan_tips_placing" = "ID ကို ညီညာသောမျက်နှာပြင်ပေါ် တင်ပါ";
 "jumio_id_scan_tips_title" = "အကြံပြုချက်များ";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "ID အမျိုးအစားကို ရွေးချယ်ပါ";
 "jumio_selfiedone_ID_Found" = "အိုင်ဒီကို တွေ့ရှိပါသည်";
 "jumio_selfiedone_continue" = "ဆက်လုပ်ရန်";
-"jumio_selfiedone_faster_verification_subtitle" = "သင်သည် ကျွန်ုပ်တို့၏ ဝယ်ယူသူများထဲမှ တစ်ဦးနှင့် သင့်အထောက်အထားကို အတည်ပြုပြီးပါက၊ သင်ယခင်က ပေးထားသည့် မှတ်ပုံတင်စာရွက်စာတမ်းကို ကျွန်ုပ်တို့ အသုံးပြုနိုင်ဖွယ်ရှိပါသည်။";
+"jumio_selfiedone_faster_verification_subtitle" = "သင်သည် Jumio ကိုအသုံးပြု၍ သင့်အထောက်အထားကို အတည်ပြုပြီးပါက၊ သင်ယခင်က ပေးထားသည့် မှတ်ပုံတင်စာရွက်စာတမ်းကို ကျွန်ုပ်တို့ အသုံးပြုနိုင်ဖွယ်ရှိပါသည်။";
 "jumio_selfiedone_faster_verification_title" = "ပိုမိုမြန်ဆန်သော အတည်ပြုမှုကို ရွေးချယ်ပါ";
 "jumio_selfiedone_no_scan_id_manually_button" = "မဟုတ်ပါ၊ ID ကို ကိုယ်တိုင်စကင်န်ဖတ်မည်";
 "jumio_selfiedone_scan_ID_manually" = "အိုင်ဒီကို ကိုယ်တိုင်စကန်ဖတ်ပါ";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "နောက်ကင်မရာသို့ ပြောင်းလိုက်သည်";
 "jumio_switched_to_front_camera" = "ရှေ့ကင်မရာသို့ ပြောင်းထားသည်";
 "jumio_try_again" = "ထပ်ကြိုးစားကြည့်ပါ";
+"jumio_voiceover_instruction_numbering" = "%li / %li";

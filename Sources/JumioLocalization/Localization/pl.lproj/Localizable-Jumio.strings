@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Przełącz aparat";
 "jumio_brazil_cnh_subtitle" = "Przed przesłaniem dokumentu upewnij się, że plik PDF cyfrowego prawa jazdy został pobrany z oficjalnej aplikacji rządowej [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Załaduj profil cyfrowy CNH w pliku PDF";
+"jumio_bsn_scan_capture_page" = "Zrób zdjęcie strony z kodem QR";
+"jumio_bsn_scan_turn_page" = "Przewróć na stronę z kodem QR";
 "jumio_button_cancel" = "Anuluj";
 "jumio_button_continue" = "Kontynuuj";
+"jumio_button_open_settings" = "Otwórz ustawienia";
 "jumio_change_issuing_country" = "Zmień kraj wydania";
 "jumio_choose_file_location" = "Wybierz lokalizację pliku";
+"jumio_consent_given" = "Udzielono zgody";
+"jumio_consent_not_given" = "Nie wyrażono zgody";
 "jumio_current_issuing_country" = "Obecny kraj wydania: %@";
 "jumio_di_back_to_previous_step" = "Nastąpi powrót do poprzedniego kroku";
 "jumio_di_choose_digital_id" = "Wybierz cyfrowe ID";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Obraz ma odbicia";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Zrób zdjęcie tylnej strony dokumentu";
 "jumio_error_instant_feedback_missing_back_title" = "Brakuje tylnej strony dokumentu";
+"jumio_error_instant_feedback_missing_barcode_title" = "Upewnij się, że cały kod kreskowy jest widoczny, ostry i nie ma na nim odblasków.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Zrób zdjęcie przedniej strony dokumentu";
 "jumio_error_instant_feedback_missing_front_title" = "Brakuje przedniej strony dokumentu";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Obraz dokumentu nie zawiera szczegółów wymaganych do weryfikacji";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Zbyt dużo światła";
 "jumio_face_reject_title_too_dark" = "Zbyt ciemno";
 "jumio_face_reject_title_too_much_movement" = "Zbyt dużo ruchu";
+"jumio_geolocation_determine_your_current_location" = "W celu weryfikacji musimy ustalić Twoją obecną lokalizację.";
+"jumio_geolocation_error_header" = "Zezwól na dostęp do lokalizacji";
+"jumio_geolocation_loaders" = "Musimy ustalić Twoją obecną lokalizację w celach weryfikacyjnych...";
+"jumio_geolocation_settings" = "Aby kontynuować weryfikację, otwórz ustawienia aplikacji i zezwól na dostęp do lokalizacji";
 "jumio_id_confirm_button_confirm" = "Potwierdź";
 "jumio_id_confirm_paragraph" = "Upewnij się, że szczegóły są wyraźnie widoczne i czytelne";
 "jumio_id_confirm_title" = "Potwierdź swoje zdjęcie";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Uchwycono";
 "jumio_id_scan_prompt_center_id" = "Wyśrodkuj swój dokument tożsamości";
 "jumio_id_scan_prompt_flip_to_back" = "Odwróć na TYŁ";
+"jumio_id_scan_prompt_hold_parallel" = "Trzymaj dokument równolegle";
 "jumio_id_scan_prompt_hold_still" = "Nie ruszaj kamerą...";
 "jumio_id_scan_prompt_hold_straight" = "Wyrównaj";
 "jumio_id_scan_prompt_move_closer" = "Przybliż";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Spróbuj ponownie";
 "jumio_id_scan_tips_focusing" = "Upewnij się, że zdjęcie jest ostre";
 "jumio_id_scan_tips_glare" = "Unikaj prześwietleń i odblasków";
+"jumio_id_scan_tips_hold_parallel" = "Trzymaj dokument tożsamości równolegle do aparatu";
 "jumio_id_scan_tips_lighting" = "Nie rób zdjęcia w ciemności";
 "jumio_id_scan_tips_placing" = "Umieść dokument tożsamości na płaskiej powierzchni";
 "jumio_id_scan_tips_title" = "Wskazówki";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Wybierz typ dokumentu tożsamości";
 "jumio_selfiedone_ID_Found" = "Znaleziono dokument tożsamości";
 "jumio_selfiedone_continue" = "Kontynuuj";
-"jumio_selfiedone_faster_verification_subtitle" = "Jeśli zweryfikowano już Twoją tożsamość u jednego z naszych klientów, być może będziemy mogli użyć wcześniej dostarczonego dokumentu tożsamości.";
+"jumio_selfiedone_faster_verification_subtitle" = "Jeśli Twoja tożsamość została już zweryfikowana za pomocą Jumio, być może będziemy mogli użyć wcześniej dostarczonego dokumentu tożsamości.";
 "jumio_selfiedone_faster_verification_title" = "Wybierz szybszą weryfikację";
 "jumio_selfiedone_no_scan_id_manually_button" = "Nie, zeskanuj dokument ręcznie";
 "jumio_selfiedone_scan_ID_manually" = "Zeskanuj dokument ręcznie";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Przełączono na tylny aparat";
 "jumio_switched_to_front_camera" = "Przełączono na przedni aparat";
 "jumio_try_again" = "Spróbuj ponownie";
+"jumio_voiceover_instruction_numbering" = "%li z %li";

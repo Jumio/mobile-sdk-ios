@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Chuyển đổi máy ảnh";
 "jumio_brazil_cnh_subtitle" = "Để tiếp tục tải lên, vui lòng đảm bảo rằng bạn đã tải xuống Giấy phép lái xe kỹ thuật số ở định dạng PDF từ ứng dụng chính thức của chính phủ [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Tải lên bản PDF của CNH Digital";
+"jumio_bsn_scan_capture_page" = "Chụp trang có mã QR";
+"jumio_bsn_scan_turn_page" = "Lật sang trang có mã QR";
 "jumio_button_cancel" = "Hủy";
 "jumio_button_continue" = "Tiếp tục";
+"jumio_button_open_settings" = "Mở cài đặt";
 "jumio_change_issuing_country" = "Thay đổi quốc gia cấp";
 "jumio_choose_file_location" = "Chọn vị trí tệp";
+"jumio_consent_given" = "Đã cấp sự đồng ý";
+"jumio_consent_not_given" = "Chưa đưa ra sự đồng ý";
 "jumio_current_issuing_country" = "Quốc gia cấp hiện tại: %@";
 "jumio_di_back_to_previous_step" = "Bạn sẽ được đưa trở lại bước trước đó";
 "jumio_di_choose_digital_id" = "Chọn ID kỹ thuật số";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Hình ảnh có phản chiếu";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Chụp ảnh mặt sau tài liệu của bạn";
 "jumio_error_instant_feedback_missing_back_title" = "Thiếu mặt sau tài liệu của bạn";
+"jumio_error_instant_feedback_missing_barcode_title" = "Đảm bảo nhìn thấy toàn bộ mã vạch, rõ nét và không bị chói sáng.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Chụp ảnh mặt trước tài liệu của bạn";
 "jumio_error_instant_feedback_missing_front_title" = "Thiếu mặt trước tài liệu của bạn";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Hình ảnh tài liệu của bạn không hiển thị các chi tiết cần thiết để xác minh";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Quá nhiều ánh sáng";
 "jumio_face_reject_title_too_dark" = "Quá tối";
 "jumio_face_reject_title_too_much_movement" = "Quá nhiều chuyển động";
+"jumio_geolocation_determine_your_current_location" = "Chúng tôi cần xác định vị trí hiện tại của bạn cho mục đích xác minh.";
+"jumio_geolocation_error_header" = "Cho phép truy cập vị trí";
+"jumio_geolocation_loaders" = "Chúng tôi cần xác định vị trí hiện tại của bạn cho mục đích xác minh...";
+"jumio_geolocation_settings" = "Để tiếp tục xác minh, hãy mở cài đặt ứng dụng của bạn và cho phép truy cập vị trí";
 "jumio_id_confirm_button_confirm" = "Xác nhận";
 "jumio_id_confirm_paragraph" = "Đảm bảo rằng có thể nhìn thấy rõ ràng và có thể đọc được các chi tiết";
 "jumio_id_confirm_title" = "Xác nhận ảnh của bạn";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Đã chụp";
 "jumio_id_scan_prompt_center_id" = "Căn giữa tài liệu của bạn";
 "jumio_id_scan_prompt_flip_to_back" = "Lật sang MẶT SAU";
+"jumio_id_scan_prompt_hold_parallel" = "Giữ giấy tờ tùy thân song song";
 "jumio_id_scan_prompt_hold_still" = "Giữ yên...";
 "jumio_id_scan_prompt_hold_straight" = "Giữ thẳng";
 "jumio_id_scan_prompt_move_closer" = "Tiến lại gần";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Thử lại";
 "jumio_id_scan_tips_focusing" = "Đảm bảo ảnh được lấy nét";
 "jumio_id_scan_tips_glare" = "Tránh phản xạ và ánh sáng chói";
+"jumio_id_scan_tips_hold_parallel" = "Giữ ID của bạn song song với camera";
 "jumio_id_scan_tips_lighting" = "Không chụp ảnh trong bóng tối";
 "jumio_id_scan_tips_placing" = "Đặt ID trên một bề mặt phẳng";
 "jumio_id_scan_tips_title" = "Mẹo";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Chọn loại giấy tờ tùy thân";
 "jumio_selfiedone_ID_Found" = "Đã tìm thấy giấy tờ tùy thân";
 "jumio_selfiedone_continue" = "Tiếp tục";
-"jumio_selfiedone_faster_verification_subtitle" = "Nếu bạn đã xác minh danh tính với một trong các khách hàng của chúng tôi, chúng tôi có thể sử dụng giấy tờ tùy thân mà bạn đã cung cấp trước đó.";
+"jumio_selfiedone_faster_verification_subtitle" = "Nếu bạn đã xác minh danh tính của mình bằng Jumio, chúng tôi có thể sử dụng giấy tờ tùy thân mà bạn đã cung cấp trước đó.";
 "jumio_selfiedone_faster_verification_title" = "Chọn xác minh nhanh hơn";
 "jumio_selfiedone_no_scan_id_manually_button" = "Không, Quét ID thủ công";
 "jumio_selfiedone_scan_ID_manually" = "Quét giấy tờ tùy thân thủ công";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Đã chuyển sang camera sau";
 "jumio_switched_to_front_camera" = "Đã chuyển sang camera trước";
 "jumio_try_again" = "Vui lòng thử lại";
+"jumio_voiceover_instruction_numbering" = "%li / %li";

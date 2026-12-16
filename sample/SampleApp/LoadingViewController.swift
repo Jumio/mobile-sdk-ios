@@ -23,6 +23,8 @@ class LoadingViewController: UIViewController {
             label.text = "Loading"
         case .uploading:
             label.text = "Uploading"
+        case .locating:
+            label.text = "Determining location"
         default:
             break
         }
@@ -34,5 +36,6 @@ extension LoadingViewController {
     enum Style {
         case loading
         case uploading
+        case locating
     }
 }

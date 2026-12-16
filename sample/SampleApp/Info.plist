@@ -15,7 +15,7 @@
 	<key>CFBundlePackageType</key>
 	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
 	<key>CFBundleShortVersionString</key>
-	<string>4.19.0</string>
+	<string>4.20.0</string>
 	<key>CFBundleURLTypes</key>
 	<array>
 		<dict>
@@ -28,13 +28,17 @@
 		</dict>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>4.19.0</string>
+	<string>4.20.0</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NFCReaderUsageDescription</key>
 	<string>This will allow $(PRODUCT_NAME) to identify you with the NFC chip in your passport.</string>
 	<key>NSCameraUsageDescription</key>
 	<string>This will allow ${PRODUCT_NAME} to take photos of your credentials.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>This will allow ${PRODUCT_NAME} to use your current location.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>This will allow ${PRODUCT_NAME} to use your current location.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Comutați camera";
 "jumio_brazil_cnh_subtitle" = "Pentru a continua cu încărcarea, asigurați-vă că ați descărcat un permis de conducere digital în format PDF din aplicația oficială a guvernului [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Încărcați CNH Digital în format PDF";
+"jumio_bsn_scan_capture_page" = "Fotografiați pagina cu codul QR";
+"jumio_bsn_scan_turn_page" = "Întoarceți la pagina cu codul QR";
 "jumio_button_cancel" = "Anulare";
 "jumio_button_continue" = "Continuare";
+"jumio_button_open_settings" = "Deschideți setările";
 "jumio_change_issuing_country" = "Schimbați țara emitentă";
 "jumio_choose_file_location" = "Alegeți locația fișierului";
+"jumio_consent_given" = "Consimțământ acordat";
+"jumio_consent_not_given" = "Consimțământ neacordat";
 "jumio_current_issuing_country" = "Țara emitentă actuală: %@";
 "jumio_di_back_to_previous_step" = "Veți fi direcționat înapoi la pasul anterior";
 "jumio_di_choose_digital_id" = "Alegeți ID-ul digital";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Imaginea are reflexii";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Fotografiați partea verso a documentului dumneavoastră";
 "jumio_error_instant_feedback_missing_back_title" = "Partea verso a documentului dumneavoastră lipsește";
+"jumio_error_instant_feedback_missing_barcode_title" = "Asigurați-vă că întregul cod de bare este vizibil, clar și fără reflexii.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Fotografiați partea din față a documentului dumneavoastră";
 "jumio_error_instant_feedback_missing_front_title" = "Partea din față a documentului dumneavoastră lipsește";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Imaginea transmisă nu prezintă datele documentului dvs. care sunt necesare pentru verificare.";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Prea multă lumină";
 "jumio_face_reject_title_too_dark" = "Prea întunecat";
 "jumio_face_reject_title_too_much_movement" = "Prea multă mișcare";
+"jumio_geolocation_determine_your_current_location" = "Trebuie să vă determinăm locația actuală în scopuri de verificare.";
+"jumio_geolocation_error_header" = "Permiteți accesul la locație";
+"jumio_geolocation_loaders" = "Trebuie să vă determinăm locația actuală în scopuri de verificare...";
+"jumio_geolocation_settings" = "Pentru a continua verificarea, deschideți setările aplicației și permiteți accesul la locație";
 "jumio_id_confirm_button_confirm" = "Confirmare";
 "jumio_id_confirm_paragraph" = "Asigurați-vă că datele sunt vizibile și lizibile";
 "jumio_id_confirm_title" = "Confirmați fotografia";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Capturat";
 "jumio_id_scan_prompt_center_id" = "Încadrați-vă documentul";
 "jumio_id_scan_prompt_flip_to_back" = "Întoarceți pe PARTEA SPATE";
+"jumio_id_scan_prompt_hold_parallel" = "Țineți documentul paralel";
 "jumio_id_scan_prompt_hold_still" = "Țineți nemișcat...";
 "jumio_id_scan_prompt_hold_straight" = "Țineți drept";
 "jumio_id_scan_prompt_move_closer" = "Apropiați";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Încercați din nou";
 "jumio_id_scan_tips_focusing" = "Asigurați-vă că fotografia este focalizată";
 "jumio_id_scan_tips_glare" = "Evitați reflexiile și lumina puternică";
+"jumio_id_scan_tips_hold_parallel" = "Țineți actul de identitate paralel cu camera";
 "jumio_id_scan_tips_lighting" = "Nu faceți fotografia pe întuneric";
 "jumio_id_scan_tips_placing" = "Așezați actul de identitate pe o suprafață plană";
 "jumio_id_scan_tips_title" = "Sfaturi";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Selectați tipul actului de identitate";
 "jumio_selfiedone_ID_Found" = "Document de identitate găsit";
 "jumio_selfiedone_continue" = "Continuă";
-"jumio_selfiedone_faster_verification_subtitle" = "Dacă v-ați verificat deja identitatea cu unul dintre clienții noștri, este posibil să putem utiliza un act de identitate pe care l-ați furnizat anterior.";
+"jumio_selfiedone_faster_verification_subtitle" = "Dacă v-ați verificat deja identitatea folosind Jumio, este posibil să putem utiliza un act de identitate pe care l-ați furnizat anterior.";
 "jumio_selfiedone_faster_verification_title" = "Alegeți o verificare mai rapidă";
 "jumio_selfiedone_no_scan_id_manually_button" = "Nu, scanează documentul manual";
 "jumio_selfiedone_scan_ID_manually" = "Scanați actul de identitate manual";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "S-a comutat la camera din spate";
 "jumio_switched_to_front_camera" = "S-a comutat la camera frontală";
 "jumio_try_again" = "Încercați din nou";
+"jumio_voiceover_instruction_numbering" = "%li din %li";

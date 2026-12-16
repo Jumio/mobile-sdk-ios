@@ -89,6 +89,12 @@ class CustomUINavigationController: UINavigationController {
         loadingViewController.style = style
         pushViewController(loadingViewController, animated: true)
     }
+
+    private func presentLocationError(_ error: Jumio.LocationError) {
+        let alert = UIAlertController(title: "Location Error", message: "\(error)", preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: "OK", style: .default))
+        present(alert, animated: true)
+    }
     
     private func clean() {
         // clean all leftovers, all jumio instances should be set to nil to avoid any memory leaks
@@ -297,6 +303,25 @@ extension CustomUINavigationController: ControllerHandling.Delegate {
     func controller(initialized credentialHandling: CredentialHandling) {
         self.credentialHandling = credentialHandling
         credentialHandling.delegate = self
+    }
+
+    func controller(locationStateChanged: Jumio.LocationState, error: Jumio.LocationError?) {
+        switch locationStateChanged {
+        case .locating:
+            pushLoadingViewController(with: .locating)
+        case .finished:
+            if topViewController is LoadingViewController {
+                popViewController(animated: false)
+            }
+        case .error:
+            if topViewController is LoadingViewController {
+                popViewController(animated: false)
+            }
+            (topViewController as? StartViewController)?.resetStartButton()
+            presentLocationError(error ?? .failed)
+        @unknown default:
+            break
+        }
     }
 }
 

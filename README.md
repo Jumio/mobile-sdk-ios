@@ -5,7 +5,6 @@
   <a href="https://jumio.github.io/mobile-sdk-ios/Jumio/"><img src="https://img.shields.io/github/v/release/Jumio/Mobile-SDK-IOS?label=API%20doc&color=green&style=flat" alt="API Doc" /></a>
   <a href="#copyright"><img src="https://img.shields.io/cocoapods/l/JumioMobileSDK.svg?style=flat" alt="License" /></a>
   <a href="#general-requirements"><img src="https://img.shields.io/cocoapods/p/JumioMobileSDK.svg?style=flat" alt="Platform" /></a>
-  <a href="https://cocoapods.org/pods/Jumio"><img src="https://img.shields.io/cocoapods/v/Jumio.svg?style=flat" alt="Pod Version" /></a>
   <a href="https://github.com/Carthage/Carthage"><img src="https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat" alt="Carthage" /></a>
   <a href="https://docs.swift.org/swiftpm/documentation/packagemanagerdocs/"><img src="https://img.shields.io/badge/Swift_Package_Manager-compatible-orange?style=flat-square" alt="SPM" /></a>
   <a href="https://swift.org/"><img src="https://img.shields.io/badge/Swift-4.x,%205.x%20&%206.x-orange.svg?style=flat" alt="Carthage" /></a>
@@ -215,8 +214,6 @@ App thinning (app slicing, bitcode and on-demand resources) is supported within 
 ## Language Localization
 
 Our SDK supports localization for different languages. All label texts and button titles can be changed and localized using the `Localizable-Jumio.strings` file. Just adapt the values to your required language, add it to your app or framework project and mark it as Localizable. This way, when upgrading our SDK to a newer version your localization file won't be overwritten. Make sure, that the content of this localization file is up to date after an SDK update.
-
-ℹ️&nbsp;&nbsp;**Note:** If using CocoaPods, the original file is located under `/Pods/Jumio/Localizations`.
 
 ℹ️&nbsp;&nbsp;**Note:** If using Swift Package Manager, make sure to add your supported languages in the Info.plist under the CFBundleLocalizations key.
 

@@ -9,7 +9,6 @@ Jumio’s products allow businesses to establish the genuine identity of their u
 - [Code Documentation](#code-documentation)
 - [Setup](#setup)
   - [Dependencies](#dependencies)
-    - [Via Cocoapods](#via-cocoapods)
     - [Via Swift Package Manager](#via-swift-package-manager)
     - [Via Carthage](#via-carthage)
     - [Manually](#manually)
@@ -36,6 +35,7 @@ Jumio’s products allow businesses to establish the genuine identity of their u
 - [Default UI](#default-ui)
 - [Custom UI](#custom-ui)
   - [Controller Handling](#controller-handling)
+  - [Location Handling](#location-handling)
   - [Credential Handling](#credential-handling)
   - [ScanPart Handling](#scanpart-handling)
   - [Result and Error Handling](#result-and-error-handling)
@@ -48,7 +48,7 @@ Jumio’s products allow businesses to establish the genuine identity of their u
 
 ## Release Notes
 
-Please refer to our [Change Log](changelog.md) for more information. Current SDK version: **4.19.0**
+Please refer to our [Change Log](changelog.md) for more information. Current SDK version: **4.20.0**
 
 For technical changes that should be considered when updating the SDK, please read our [Transition Guide](transition_guide.md).
 
@@ -65,44 +65,7 @@ The [basic setup](../README.md#basics) is required before continuing with the fo
 
 ### Dependencies
 
-#### Via Cocoapods
-
-Jumio supports CocoaPods as dependency management tool for easy integration of the SDK. You are required to use **Cocoapods 1.11.0** or newer.
-
-If you are not yet using Cocoapods in your project, first run:
-
-```
-sudo gem install cocoapods
-pod init
-```
-
-Then update your local clone of the specs repo in Terminal to ensure that you are using the latest podspec files using:
-
-```
-pod repo update
-```
-
-Adapt your Podfile and add the pods according to the product(s) you want use. Check the following example how a Podfile could look like, with a list of all available Jumio pods:
-
-⚠️&nbsp;__Note:__ Please do not include everything! Make sure to **only** use pods that provide to the services you need! It's only possible to add 1 core functionality, but as many addons as needed.
-
-```
-source 'https://github.com/CocoaPods/Specs.git'
-
-platform :ios, '15.0'
-use_frameworks! # Required for proper framework handling
-
-#Core (always add):
-pod 'Jumio/Jumio', '~>4.19.0' # Manual & DocFinder Capture
-
-#Addons:
-pod 'Jumio/Liveness', '~>4.19.0' # Liveness functionality
-pod 'Jumio/DefaultUI', '~>4.19.0' # Default UI functionality
-pod 'Jumio/NFC', '~>4.19.0' # NFC functionality
-
-#All:
-pod 'Jumio/All', '~>4.19.0' # All Jumio products with all available scanning methods
-```
+⚠️&nbsp;__Note:__ The CocoaPods trunk has been made read-only by its maintainers, so new SDK versions can no longer be published to CocoaPods. The last version available via CocoaPods is **4.19.0**; existing releases remain available there.
 
 #### Via Swift Package Manager
 
@@ -134,12 +97,12 @@ Adapt you Cartfile and add Jumio dependencies. Check the following example how a
 ```
 
 #Core (always add):
-binary "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/Carthage/Jumio.json" == 4.19.0
+binary "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/Carthage/Jumio.json" == 4.20.0
 
 #Addons:
-binary "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/Carthage/JumioLiveness.json" == 4.19.0
-binary "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/Carthage/JumioDefaultUI.json" == 4.19.0
-binary "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/Carthage/JumioNFC.json" == 4.19.0
+binary "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/Carthage/JumioLiveness.json" == 4.20.0
+binary "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/Carthage/JumioDefaultUI.json" == 4.20.0
+binary "https://raw.githubusercontent.com/Jumio/mobile-sdk-ios/master/Carthage/JumioNFC.json" == 4.20.0
 
 ```
 
@@ -153,7 +116,7 @@ carthage update --use-xcframeworks
 
 ### Manually
 
-Download our frameworks manually via [ios-jumio-mobile-sdk-4.19.0.zip](https://repo.mobile.jumio.ai/com/jumio/ios/jumio-mobile-sdk/4.19.0/ios-jumio-mobile-sdk-4.19.0.zip).
+Download our frameworks manually via [ios-jumio-mobile-sdk-4.20.0.zip](https://repo.mobile.jumio.ai/com/jumio/ios/jumio-mobile-sdk/4.20.0/ios-jumio-mobile-sdk-4.20.0.zip).
 
 ⚠️&nbsp;__Note:__ Our sample project on GitHub contains the sample implementation without our frameworks. The project file contains a “Run Script Phase” which downloads our frameworks automatically during build time.
 
@@ -162,7 +125,6 @@ The Jumio Mobile SDK consists of several dynamic frameworks. Depending on which 
 Please see [Strip unused frameworks](integration_faq.md#strip-unused-frameworks) for more information.
 
 Add the following linker flags to your Xcode Build Settings:  
-⚠️&nbsp;__Note:__ Added automatically if using CocoaPods.
 
 - "-lc++"
 - "-ObjC" (recommended) or -all_load
@@ -301,17 +263,17 @@ Jumio.Preloader.shared.delegate = {your delegate}
 
 ## Initialization
 
-Create an OAuth2 Client ID and Client secret pair for your backend in the Jumio Portal under **Settings &gt; Configuration &gt; API credentials &gt; OAuth2 Clients**, with the permission **"Initiate" only**. See [API Credentials](https://documentation.jumio.ai/docs/portals/settings/IDVSettings#api-credentials) for details. 
+Create an OAuth2 Client ID and Client secret pair for your backend in the Jumio Portal under **Settings &gt; Configuration &gt; API credentials &gt; OAuth2 Clients**, with the permission **"Initiate" only**. See [API Credentials](https://documentation.jumio.ai/docs/portals/settings/IDVSettings#api-credentials) for details.
 
-⚠️&nbsp;__Security requirement: keep credentials off the device__  
+⚠️&nbsp;__Security requirement: keep credentials off the device__
 Your Client ID, Client secret, and any legacy API token and API secret must __NEVER__ be embedded in, bundled with, sent, or stored in your mobile app. This includes source code, configuration files, resources, and build settings. Credentials in a published app can be extracted, even if obfuscated. Use them only on your server. The app must only ever receive the SDK transaction token.
 
 ### How initialization works
 
 1. Your app requests a new verification session from your backend. Authenticate this request as you would do for any other call to your backend.
-2. Your backend uses the Client ID and Client secret to generate an OAuth2 access token. 
+2. Your backend uses the Client ID and Client secret to generate an OAuth2 access token.
 3. Your backend sends a workflow request using the OAuth2 access token and receives the SDK transaction token. For more details, please refer to Authentication and Encryption.
-4. Your backend returns only the SDK transaction token to the app.
+4. Your backend returns __only the SDK transaction token__ to the app.
 5. Your app initializes the Jumio SDK with the SDK transaction token.
 
 ```
@@ -329,6 +291,7 @@ self.present(jumioViewController, animated: true, completion: nil)
 ```
 
 ⚠️&nbsp;__Already shipped credentials in an app?__ Treat them as compromised. Rotate them and release an updated app version that retrieves the SDK transaction token from your backend. Contact your Jumio Account Manager if you need help.
+```
 
 ## Configuration
 
@@ -534,6 +497,7 @@ List of all possible reject reasons returned if Instant Feedback is used. The ac
 | 201  | NO_DOC               | No document could be detected                               |
 | 206  | MISSING_BACK         | Backside of the document is missing                         |
 | 214  | MISSING_FRONT        | Frontside of the document is missing                        |
+| 218  | MISSING_BARCODE      | Barcode of the document is missing or not readable          |
 | 401  | UNSUPPORTED_DOCUMENT | Frontside or backside of document is unsupported            |
 | 501  | INVALID_CERTIFICATE  | Document has no valid certificate, relevant for digital ids |
 | 2001 | BLURRY               | Document image is unusable because it is blurry             |
@@ -566,6 +530,16 @@ List of all **_error codes_** that are available via the `code` and `message` pr
 You can use Jumio SDK with the default theme or specify a custom theme (see [Customization](#customization) for details). Please note that the Jumio SDK launches in portrait mode only.
 You can start DefaultUI by calling `startDefaultUI` method on `Jumio.SDK` instance.
 Please make sure to include the dependency `Jumio/DefaultUI`.
+
+Optionally, implement `jumio(sdk: Jumio.SDK, logicalError: Jumio.LogicalError)` of the `JumioDefaultUIDelegate` protocol to be notified about logical errors that occur during the Default UI flow. A default empty implementation is provided, so implementing this method is not required.
+
+```
+func jumio(sdk: Jumio.SDK, logicalError: Jumio.LogicalError) {
+    // handle logical error
+}
+```
+
+If geolocation is required for the workflow, the Default UI collects the user's location automatically. No additional integration steps are necessary besides adding the usage description described in [Location Handling](#location-handling).
 
 ## Custom UI
 
@@ -643,6 +617,40 @@ The `termsOfUse` parameter provides a [`Jumio.TermsOfUse`][jumioTermsOfUse] cont
 - `url`: The URL to redirect the user to Jumio’s terms of use details.
 
 If the `termsOfUse` parameter is `null`, then it should be ignored.
+
+### Location Handling
+
+If the workflow requires the user's geolocation, [`Jumio.Controller.isLocationRequired`][jumioController] is `true`. In this case, call `startLocating(delegate:)` on the controller and wait for the `.finished` state before starting a credential. The SDK shows the iOS location permission dialog if the permission has not been determined yet and then collects the user's location. If a credential is started before location collection has finished, the logical error `geoLocationRequired` is reported.
+
+⚠️&nbsp;&nbsp;**Note:** Add the `NSLocationWhenInUseUsageDescription` key with a meaningful description to the `Info.plist` of your app.
+
+```
+if controller.isLocationRequired {
+    controller.startLocating(delegate: self)
+} else {
+    // start credential
+}
+```
+
+Implement the `JumioLocationDelegate` protocol (also available as `Jumio.Controller.LocationDelegate`) to be notified about the location state. The method is called on the main actor.
+
+```
+func location(state: Jumio.LocationState, error: Jumio.LocationError?) {
+    switch state {
+    case .locating:
+        // show a loading indicator
+    case .finished:
+        // start credential
+    case .error:
+        // handle error
+    }
+}
+```
+
+- `Jumio.LocationState` values: `locating`, `finished`, `error`
+- `Jumio.LocationError` values: `permissionDenied`, `deviceLocationDisabled`, `timeout`, `failed`. The error is only set if the state is `error`.
+
+Subsequent calls of `startLocating(delegate:)` within the same SDK session immediately report `.finished`.
 
 ### Credential Handling
 
@@ -811,7 +819,7 @@ The following sequence diagram outlines an overview of ScanPart handling details
 
 Start the scanning process by initializing the scan part. Provide a `Jumio.Credential.Part` from the list below:
 
-- [`Jumio.Credential.Part`][jumioCredentialPart] values: `front`, `back`, `face`, `nfc`, `document`, `multipart`, `digital`
+- [`Jumio.Credential.Part`][jumioCredentialPart] values: `front`, `back`, `face`, `nfc`, `document`, `multipart`, `digital`, `additionalPart(pageNumber: Int)`
 
 Each [`Jumio.Scan.Part`][jumioScanPart] has an associated `scanMode`. Depending on the scan mode, you need to provide a different user guidance. The following scan modes are available for the different `Jumio.Credential.Part`s:
 
@@ -821,6 +829,8 @@ Each [`Jumio.Scan.Part`][jumioScanPart] has an associated `scanMode`. Depending 
   - `nfc`: `nfc`
   - `face`: `faceManual`, `liveness`, `livenessPremium`
   - `document`: `manual`, `file`
+
+`additionalPart(pageNumber:)` is a server-driven additional page (e.g. an additional passport page) that is captured after the main credential parts. The `pageNumber` identifies the requested page.
 
 During the scanning process, use the `scanPart` delegate method to check on the scanning progress.
 
@@ -910,7 +920,7 @@ Then call [`controller?.finish()`][controllerFinish] to end the user journey.
 
 [`Jumio.Scan.Update`][jumioScanUpdate]s are sent via `jumio(scanPart: Jumio.Scan.Part, updates update: Jumio.Scan.Update, data: Any?)` and cover scan information that is relevant and might need to be displayed during the scanning process.
 
-- [`Jumio.Scan.Update`][jumioScanUpdate] values: `fallback(FallbackReason)`, `nfcExtractionStarted`, `nfcExtractionProgress`, `nfcExtractionFinished`, `extractionState(ExtractionState)`, `flash(FlashState)`, `nextPosition`, `cameraAvailable`
+- [`Jumio.Scan.Update`][jumioScanUpdate] values: `fallback(FallbackReason)`, `nfcExtractionStarted`, `nfcExtractionProgress`, `nfcExtractionFinished`, `extractionState(ExtractionState)`, `flash(FlashState)`, `nextPosition`, `cameraAvailable`, `extractionProgress(Float)`
 
   - In case of a `fallback`, the `scanMode` changed and you should adapt the user interface to reflect the new scan mode. For example, if you fallback to a manual scan method, you might want to show a shutter button.
   - `nfcExtractionStarted`, `nfcExtractionProgress`, and `nfcExtractionFinished` make it possible to track the progress of a NFC scan. `nfcExtractionProgress` additionally delivers an integer in the data parameter in the range of 0-100 to signal the progress in the current data group.
@@ -918,6 +928,7 @@ Then call [`controller?.finish()`][controllerFinish] to end the user journey.
   - `flash` signals the enabling or disabling of the camera flash.
   - `nextPosition` signals that the user needs to take a second image, e.g., needs to move the face in a liveness scan.
   - `cameraAvailable` signals that the camera loaded successfully. Note that `cameraAvailable` is also called when the camera facing was successfully changed.
+  - `extractionProgress(Float)` provides liveness face scanning extraction progress updates. The parameter defines the progress as a Float between 0.0 and 1.0.
 
 * [`Jumio.Scan.Update.FallbackReason`][jumioFallbackReason] values: `userAction`, `lowPerformance`
 
@@ -967,7 +978,7 @@ func jumio(controller: Jumio.Controller, error: Jumio.Error) {
 
 The delegate method `(controller: Jumio.Controller, error: Jumio.LogicalError)` has to be implemented to handle data after an unsuccessful scan. [`Jumio.LogicalError`][jumioLogicalError] case occurs whenever some kind of logical error occurs. (For example: `.deadCredential: Credential` is returned when a credential has already been finished or canceled and can’t execute any action anymore. Controller has to be finished or canceled before a new one can be initialized.
 
-- [`Jumio.LogicalError`][jumioLogicalError] values: `dependencyWrongVersion`, `notYetImplemented`, `deadController`, `errorNotRetryable`, `needToConsentFirst`, `controllerNotCompleted`, `isBeingFinished`, `multipleCredentials`, `unknownCredential`, `deadCredential`, `credentialNotCompleted`, `multipleScanParts`, `unknownScanPart`, `scanPartNotCompleted`, `deadScanPart`, `noFallbackAvailable`, `takePictureNotAllowed`, `tokenValidationFailed`, `dataCenterValidationFailed`
+- [`Jumio.LogicalError`][jumioLogicalError] values: `dependencyWrongVersion`, `notYetImplemented`, `deadController`, `errorNotRetryable`, `needToConsentFirst`, `controllerNotCompleted`, `isBeingFinished`, `multipleCredentials`, `unknownCredential`, `deadCredential`, `credentialNotCompleted`, `multipleScanParts`, `unknownScanPart`, `scanPartNotCompleted`, `deadScanPart`, `noFallbackAvailable`, `takePictureNotAllowed`, `tokenValidationFailed`, `dataCenterValidationFailed`, `pendingLowOrderCredential`, `needConsentForLookupResult`, `needConsentForFasterVerification`, `geoLocationRequired`
 
 ```
 func jumio(controller: Jumio.Controller, logicalError: Jumio.LogicalError) {
@@ -1011,6 +1022,8 @@ The surface tool utilizes each screen of Jumio's [Default UI](#default-ui) to vi
 After customizing the SDK via the surface tool, you can click the `Swift` button in the **Output** menu on the bottom right to copy the code from the theme [`Jumio.Theme`][jumioTheme] to your iOS app's.
 
 You can customize Jumio SDK UI. By using [`Jumio.Theme`][jumioTheme] class you can create your own theme and set it to your Jumio instance. You can use ['our sample app'](../sample/SampleApp/DefaultUI+Customization.swift) as guide to create your theme.
+
+The progress bar shown during liveness face scanning can be customized with `Jumio.Theme.ScanView.loadingbarForeground` and `Jumio.Theme.ScanView.loadingbarBackground`.
 
 #### Dark Mode
 

@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Перемкнути камеру";
 "jumio_brazil_cnh_subtitle" = "Щоб продовжити завантаження, переконайтеся, що ви завантажили PDF-файл цифрових водійських прав з офіційного урядового застосунку [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Завантажити CNH Digital PDF";
+"jumio_bsn_scan_capture_page" = "Сфотографуйте сторінку з QR-кодом";
+"jumio_bsn_scan_turn_page" = "Перегорніть на сторінку з QR-кодом";
 "jumio_button_cancel" = "Скасувати";
 "jumio_button_continue" = "Продовжити";
+"jumio_button_open_settings" = "Відкрити налаштування";
 "jumio_change_issuing_country" = "Змінити країну видачі";
 "jumio_choose_file_location" = "Виберіть розташування файлу";
+"jumio_consent_given" = "Згоду надано";
+"jumio_consent_not_given" = "Згоду не надано";
 "jumio_current_issuing_country" = "Поточна країна видачі: %@";
 "jumio_di_back_to_previous_step" = "Ви повернетеся до попереднього кроку";
 "jumio_di_choose_digital_id" = "Виберіть цифрове ID";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "На зображенні є відблиски";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Сфотографуйте зворотну сторону документа";
 "jumio_error_instant_feedback_missing_back_title" = "Зворотна сторона вашого документа відсутня";
+"jumio_error_instant_feedback_missing_barcode_title" = "Переконайтеся, що штрих-код видно повністю, він чіткий і на ньому немає відблисків.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Сфотографуйте лицеву сторону документа";
 "jumio_error_instant_feedback_missing_front_title" = "Лицева сторона вашого документа відсутня";
 "jumio_error_instant_feedback_missing_part_doc_title" = "На зображенні вашого документа немає деталей, необхідних для перевірки";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Занадто багато світла";
 "jumio_face_reject_title_too_dark" = "Занадто темно";
 "jumio_face_reject_title_too_much_movement" = "Занадто багато руху";
+"jumio_geolocation_determine_your_current_location" = "Нам потрібно визначити ваше поточне місцезнаходження для цілей верифікації.";
+"jumio_geolocation_error_header" = "Дозволити доступ до геолокації";
+"jumio_geolocation_loaders" = "Нам потрібно визначити ваше поточне місцезнаходження для верифікації...";
+"jumio_geolocation_settings" = "Щоб продовжити перевірку, відкрийте налаштування програми та дозвольте доступ до геоданих";
 "jumio_id_confirm_button_confirm" = "Підтвердити";
 "jumio_id_confirm_paragraph" = "Переконайтеся, що деталі чіткі та розбірливі";
 "jumio_id_confirm_title" = "Підтвердьте ваше фото";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Знято";
 "jumio_id_scan_prompt_center_id" = "Розташуйте документ по центру";
 "jumio_id_scan_prompt_flip_to_back" = "Повернути ЗВОРОТНИМ боком";
+"jumio_id_scan_prompt_hold_parallel" = "Тримайте документ паралельно";
 "jumio_id_scan_prompt_hold_still" = "Не рухайтесь...";
 "jumio_id_scan_prompt_hold_straight" = "Тримайтесь рівно";
 "jumio_id_scan_prompt_move_closer" = "Підсуньтесь ближче";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Повторити спробу";
 "jumio_id_scan_tips_focusing" = "Переконайтеся, що фотографія у фокусі";
 "jumio_id_scan_tips_glare" = "Уникайте відбиття та відблисків";
+"jumio_id_scan_tips_hold_parallel" = "Тримайте документ паралельно камері";
 "jumio_id_scan_tips_lighting" = "Не фотографуйте в темряві";
 "jumio_id_scan_tips_placing" = "Покладіть документ, що посвідчує особу, на рівну поверхню";
 "jumio_id_scan_tips_title" = "Поради";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Виберіть тип посвідчення особи";
 "jumio_selfiedone_ID_Found" = "Документ знайдено";
 "jumio_selfiedone_continue" = "Продовжити";
-"jumio_selfiedone_faster_verification_subtitle" = "Якщо ви вже підтвердили свою особу в одного з наших клієнтів, можливо, ми зможемо використати наданий вами раніше документ, що посвідчує особу.";
+"jumio_selfiedone_faster_verification_subtitle" = "Якщо ви вже підтвердили свою особу за допомогою Jumio, можливо, ми зможемо використати наданий вами раніше документ, що посвідчує особу.";
 "jumio_selfiedone_faster_verification_title" = "Оберіть швидшу верифікацію";
 "jumio_selfiedone_no_scan_id_manually_button" = "Ні, відсканувати документ вручну";
 "jumio_selfiedone_scan_ID_manually" = "Сканувати документ вручну";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Переключено на задню камеру";
 "jumio_switched_to_front_camera" = "Переключено на передню камеру";
 "jumio_try_again" = "Повторіть спробу";
+"jumio_voiceover_instruction_numbering" = "%li з %li";

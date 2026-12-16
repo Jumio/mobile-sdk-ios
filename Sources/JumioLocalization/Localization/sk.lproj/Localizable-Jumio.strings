@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Prepnutie fotoaparátu";
 "jumio_brazil_cnh_subtitle" = "Než začnete s nahrávaním, uistite sa, že ste si stiahli dokument PDF s digitálnym vodičským preukazom z oficiálnej štátnej aplikácie [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Nahrajte PDF s dokumentom CNH Digital";
+"jumio_bsn_scan_capture_page" = "Odfotografujte stranu s QR kódom";
+"jumio_bsn_scan_turn_page" = "Otočte na stránku s QR kódom";
 "jumio_button_cancel" = "Zrušiť";
 "jumio_button_continue" = "Pokračovať";
+"jumio_button_open_settings" = "Otvoriť nastavenia";
 "jumio_change_issuing_country" = "Zmeniť krajinu vydania";
 "jumio_choose_file_location" = "Vyberte umiestnenie súboru";
+"jumio_consent_given" = "Súhlas udelený";
+"jumio_consent_not_given" = "Súhlas nebol udelený";
 "jumio_current_issuing_country" = "Aktuálna krajina vydania: %@";
 "jumio_di_back_to_previous_step" = "Budete presmerovaní späť na predchádzajúci krok";
 "jumio_di_choose_digital_id" = "Vyberte digitálne ID";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Na obrázku sú odrazy svetla";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Odfotografujte zadnú časť svojho preukazu totožnosti";
 "jumio_error_instant_feedback_missing_back_title" = "Chýba zadná strana vášho preukazu totožnosti";
+"jumio_error_instant_feedback_missing_barcode_title" = "Uistite sa, že je celý čiarový kód viditeľný, jasný a bez odleskov.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Odfotografujte prednú časť svojho preukazu totožnosti";
 "jumio_error_instant_feedback_missing_front_title" = "Chýba predná strana vášho preukazu totožnosti";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Fotografia vášho preukazu totožnosti nezobrazuje údaje potrebné na overenie";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Príliš veľa svetla";
 "jumio_face_reject_title_too_dark" = "Príliš tmavé";
 "jumio_face_reject_title_too_much_movement" = "Príliš veľa pohybu";
+"jumio_geolocation_determine_your_current_location" = "Na účely overenia potrebujeme zistiť vašu aktuálnu polohu.";
+"jumio_geolocation_error_header" = "Povoliť prístup k polohe";
+"jumio_geolocation_loaders" = "Na účely overenia musíme určiť vašu aktuálnu polohu...";
+"jumio_geolocation_settings" = "Ak chcete pokračovať v overovaní, otvorte nastavenia aplikácie a povoľte prístup k polohe";
 "jumio_id_confirm_button_confirm" = "Potvrdiť";
 "jumio_id_confirm_paragraph" = "Uistite sa, že všetky detaily sú jasne viditeľné a čitateľné";
 "jumio_id_confirm_title" = "Potvrďte svoju fotografiu";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Odfotené";
 "jumio_id_scan_prompt_center_id" = "Vycentrujte dokument";
 "jumio_id_scan_prompt_flip_to_back" = "Otočte na ZADNÚ stranu";
+"jumio_id_scan_prompt_hold_parallel" = "Držte preukaz rovnobežne";
 "jumio_id_scan_prompt_hold_still" = "Nehýbte sa...";
 "jumio_id_scan_prompt_hold_straight" = "Držte sa vzpriamene";
 "jumio_id_scan_prompt_move_closer" = "Pristúpte bližšie";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Skúste znova";
 "jumio_id_scan_tips_focusing" = "Uistite sa, že je fotografia zaostrená";
 "jumio_id_scan_tips_glare" = "Vyhnite sa odrazom a oslneniu";
+"jumio_id_scan_tips_hold_parallel" = "Držte svoj preukaz totožnosti rovnobežne s fotoaparátom";
 "jumio_id_scan_tips_lighting" = "Nefotografujte v tme";
 "jumio_id_scan_tips_placing" = "Umiestnite doklad totožnosti na rovný povrch";
 "jumio_id_scan_tips_title" = "Tipy";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Vyberte typ preukazu totožnosti";
 "jumio_selfiedone_ID_Found" = "Doklad totožnosti nájdený";
 "jumio_selfiedone_continue" = "Pokračovať";
-"jumio_selfiedone_faster_verification_subtitle" = "Ak ste už overili svoju totožnosť u jedného z našich zákazníkov, možno budeme môcť použiť preukaz totožnosti, ktorý ste nám poskytli už predtým.";
+"jumio_selfiedone_faster_verification_subtitle" = "Ak ste svoju totožnosť už overili pomocou Jumio, možno budeme môcť použiť preukaz totožnosti, ktorý ste poskytli predtým.";
 "jumio_selfiedone_faster_verification_title" = "Vyberte si rýchlejšie overenie";
 "jumio_selfiedone_no_scan_id_manually_button" = "Nie, naskenovať preukaz manuálne";
 "jumio_selfiedone_scan_ID_manually" = "Naskenovať doklad manuálne";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Prepli ste na zadný fotoaparát";
 "jumio_switched_to_front_camera" = "Prepli ste na predný fotoaparát";
 "jumio_try_again" = "Skúste to znova";
+"jumio_voiceover_instruction_numbering" = "%li z %li";

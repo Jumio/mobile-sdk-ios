@@ -11,8 +11,20 @@ For detailed technical changes please refer to our [Transition Guide](transition
 
 ## Support Period
 
-Current SDK version: __4.19.0__  
+Current SDK version: __4.20.0__  
 Please refer to our [SDK maintenance and support policy](maintenance_policy.md) for more information about Mobile SDK maintenance and support.
+
+## SDK Version: 4.20.0
+
+![Improvement](https://img.shields.io/badge/Improvement-green) Added BSN page capture for Dutch passports
+
+![Improvement](https://img.shields.io/badge/Improvement-green) Added QR and barcode readability checks
+
+![Improvement](https://img.shields.io/badge/Improvement-green) Improved accessibility to meet the latest WCAG standards
+
+![Improvement](https://img.shields.io/badge/Improvement-green) Added GPS location collection support
+
+![Improvement](https://img.shields.io/badge/Improvement-green) Updated the Selfie capture user experience
 
 ## SDK Version: 4.19.0
 

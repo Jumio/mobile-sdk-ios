@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Eqleb għall-kamera l-oħra";
 "jumio_brazil_cnh_subtitle" = "Biex ittella' l-PDF, aċċerta li niżżilt PDF tal-liċenzja tas-sewqan diġitali mill-applikazzjoni uffiċjali tal-gvern [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Tella' PDF ta' CNH Digital";
+"jumio_bsn_scan_capture_page" = "Ħu ritratt tal-paġna bil-kodiċi QR";
+"jumio_bsn_scan_turn_page" = "Aqleb għall-paġna bil-kodiċi QR";
 "jumio_button_cancel" = "Ikkanċella";
 "jumio_button_continue" = "Kompli";
+"jumio_button_open_settings" = "Iftaħ is-settings";
 "jumio_change_issuing_country" = "Biddel il-Pajjiż tal-Ħruġ";
 "jumio_choose_file_location" = "Agħżel il-post tal-fajl";
+"jumio_consent_given" = "Kunsens mogħti";
+"jumio_consent_not_given" = "Kunsens mhux mogħti";
 "jumio_current_issuing_country" = "Pajjiż tal-Ħruġ Attwali: %@";
 "jumio_di_back_to_previous_step" = "Se tittieħed lura għall-pass preċedenti";
 "jumio_di_choose_digital_id" = "Agħżel ID Diġitali";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "L-immaġni għandha r-riflessjonijiet";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Ħu ritratt tan-naħa ta' wara tad-dokument tiegħek";
 "jumio_error_instant_feedback_missing_back_title" = "In-naħa ta' wara tad-dokument tiegħek hija nieqsa";
+"jumio_error_instant_feedback_missing_barcode_title" = "Kun żgur li l-barcode kollu huwa viżibbli, ċar u mingħajr dija.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Ħu ritratt tan-naħa ta' quddiem tad-dokument tiegħek";
 "jumio_error_instant_feedback_missing_front_title" = "In-naħa ta' quddiem tad-dokument tiegħek hija nieqsa";
 "jumio_error_instant_feedback_missing_part_doc_title" = "L-immaġni tad-dokument tiegħek ma turix id-dettalji meħtieġa għall-verifika";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Hemm wisq dawl";
 "jumio_face_reject_title_too_dark" = "Wisq mudlam";
 "jumio_face_reject_title_too_much_movement" = "Hemm wisq moviment";
+"jumio_geolocation_determine_your_current_location" = "Għandna bżonn niddeterminaw il-post attwali tiegħek għal skopijiet ta' verifika.";
+"jumio_geolocation_error_header" = "Ħalli l-aċċess għall-post";
+"jumio_geolocation_loaders" = "Għandna bżonn niddeterminaw il-post attwali tiegħek għal skopijiet ta' verifika...";
+"jumio_geolocation_settings" = "Biex tkompli l-verifika, iftaħ is-settings tal-app tiegħek u ppermetti l-aċċess għall-post";
 "jumio_id_confirm_button_confirm" = "Ikkonferma";
 "jumio_id_confirm_paragraph" = "Aċċerta li d-dettalji kollha huma viżibbli u li jistgħu jinqraw";
 "jumio_id_confirm_title" = "Ikkonferma r-ritratt tiegħek";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Maħżuna";
 "jumio_id_scan_prompt_center_id" = "Poġġi d-dokument tiegħek fin-nofs";
 "jumio_id_scan_prompt_flip_to_back" = "Dawwar għal fuq in-naħa ta' WARA";
+"jumio_id_scan_prompt_hold_parallel" = "Żomm l-ID parallel";
 "jumio_id_scan_prompt_hold_still" = "TIċċaqlaqx...";
 "jumio_id_scan_prompt_hold_straight" = "Oqgħod dritt";
 "jumio_id_scan_prompt_move_closer" = "Ersaq aktar viċin";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Erġa' pprova";
 "jumio_id_scan_tips_focusing" = "Aċċerta li r-ritratt ikun iffukat";
 "jumio_id_scan_tips_glare" = "Evita r-riflessjonijiet u d-dawl qawwi";
+"jumio_id_scan_tips_hold_parallel" = "Żomm l-ID tiegħek parallela mal-kamera";
 "jumio_id_scan_tips_lighting" = "Tiħux ir-ritratt fid-dlam";
 "jumio_id_scan_tips_placing" = "Poġġi l-ID fuq wiċċ ċatt";
 "jumio_id_scan_tips_title" = "Suġġerimenti";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Agħżel it-tip ta' dokument tal-identità";
 "jumio_selfiedone_ID_Found" = "ID Instab";
 "jumio_selfiedone_continue" = "Kompli";
-"jumio_selfiedone_faster_verification_subtitle" = "Jekk diġà vverifikajt l-identità tiegħek ma' wieħed mill-klijenti tagħna, jista' jkun li nkunu nistgħu nużaw dokument tal-ID li pprovdejt qabel.";
+"jumio_selfiedone_faster_verification_subtitle" = "Jekk diġà vverifikajt l-identità tiegħek permezz ta' Jumio, jista' jkun li nkunu nistgħu nużaw id-dokument tal-ID li pprovdejt qabel.";
 "jumio_selfiedone_faster_verification_title" = "Agħżel verifika aktar mgħaġġla";
 "jumio_selfiedone_no_scan_id_manually_button" = "Le, skennja l-ID manwalment";
 "jumio_selfiedone_scan_ID_manually" = "Skennja l-ID Manwalment";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Inqaleb għall-kamera ta' wara";
 "jumio_switched_to_front_camera" = "Inqaleb għall-kamera ta' quddiem";
 "jumio_try_again" = "Erġa' pprova";
+"jumio_voiceover_instruction_numbering" = "%li minn %li";

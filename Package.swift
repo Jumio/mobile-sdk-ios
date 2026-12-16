@@ -1,7 +1,7 @@
 // swift-tools-version:5.5
 import PackageDescription
 
-let version = "4.19.0"
+let version = "4.20.0"
 
 let package = Package(
     name: "Jumio",
@@ -64,27 +64,27 @@ let package = Package(
         .binaryTarget(
             name: "Jumio",
             url: "https://repo.mobile.jumio.ai/com/jumio/ios/jumio-mobile-sdk/\(version)/Jumio.xcframework.zip",
-            checksum: "7e25432287478eecfa171e9688092701ccab5f6af1c7c14f0005124ef08146a8"
+            checksum: "9b51f67bfd077514cf27e5a6efd271a75e0aa713a2c2a30101a0ed84c0d21064"
         ),
         .binaryTarget(
             name: "JumioLiveness",
             url: "https://repo.mobile.jumio.ai/com/jumio/ios/jumio-mobile-sdk/\(version)/JumioLiveness.xcframework.zip",
-            checksum: "9af0c1ff8d619fa3f318878eeaef9436fb412190ca450d498f08aee487d2365a"
+            checksum: "4121adbb5ae975cc16ad5da8bb844c2342295a4a7c8fcc516f65ef159f16e3e4"
         ),
         .binaryTarget(
             name: "JumioLivenessClient",
             url: "https://repo.mobile.jumio.ai/com/jumio/ios/jumio-mobile-sdk/\(version)/JumioLivenessClient.xcframework.zip",
-            checksum: "0d6016959772c86bb283666bf774f40b3591c20602ff99f40cae4ad6363d7c0f"
+            checksum: "c4881661d098a2961b1b0f513c812df96f28dc0d588f88ea9fa77910516bf09d"
         ),
         .binaryTarget(
             name: "JumioDefaultUI",
             url: "https://repo.mobile.jumio.ai/com/jumio/ios/jumio-mobile-sdk/\(version)/JumioDefaultUI.xcframework.zip",
-            checksum: "e11d274e2d23d5df3fc62f38927a8d7c10c109f38cd6b239752487f2f226712f"
+            checksum: "974142419ffda6c56a1a7ec16784db7125fad217d17af225a312d291f60ecf05"
         ),
         .binaryTarget(
             name: "JumioNFC",
             url: "https://repo.mobile.jumio.ai/com/jumio/ios/jumio-mobile-sdk/\(version)/JumioNFC.xcframework.zip",
-            checksum: "d3cba8f7e131c8c353cee2697a344c7bb720de990c6895bb5948bf7a6a47bd4b"
+            checksum: "172fc3ec8a5373abd9c3ab75ff974f4b72b7b2891c486a6ccc5c7e042a242e39"
         ),
     ]
 )

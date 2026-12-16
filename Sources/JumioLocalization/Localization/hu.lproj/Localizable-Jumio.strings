@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Kamera váltása";
 "jumio_brazil_cnh_subtitle" = "A feltöltés folytatásához feltétlenül töltsön le egy PDF-formátumú digitális járművezetői engedélyt a hivatalos kormányzati alkalmazásból [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "CNH Digital PDF feltöltése";
+"jumio_bsn_scan_capture_page" = "Fényképezze le a QR-kódot tartalmazó oldalt";
+"jumio_bsn_scan_turn_page" = "Lapozzon a QR-kódos oldalra";
 "jumio_button_cancel" = "Mégse";
 "jumio_button_continue" = "Tovább";
+"jumio_button_open_settings" = "Beállítások megnyitása";
 "jumio_change_issuing_country" = "Kiállító ország módosítása";
 "jumio_choose_file_location" = "Fájl helyének kiválasztása";
+"jumio_consent_given" = "Hozzájárulás megadva";
+"jumio_consent_not_given" = "Hozzájárulás nincs megadva";
 "jumio_current_issuing_country" = "Jelenlegi kibocsátó ország: %@";
 "jumio_di_back_to_previous_step" = "Visszairányítjuk az előző lépéshez";
 "jumio_di_choose_digital_id" = "Válasszon digitális azonosítót";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "A kép tükröződik";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Készítsen egy fényképet a dokumentum hátoldaláról";
 "jumio_error_instant_feedback_missing_back_title" = "A dokumentum hátoldala hiányzik";
+"jumio_error_instant_feedback_missing_barcode_title" = "Ügyeljen arra, hogy a teljes vonalkód látható, éles és csillogásmentes legyen.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Készítsen egy fényképet a dokumentum elülső oldaláról";
 "jumio_error_instant_feedback_missing_front_title" = "A dokumentum elülső oldala hiányzik";
 "jumio_error_instant_feedback_missing_part_doc_title" = "A dokumentumban lévő fényképen nem látszanak az ellenőrzéshez szükséges adatok";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Túl sok fény";
 "jumio_face_reject_title_too_dark" = "Túl sötét";
 "jumio_face_reject_title_too_much_movement" = "Túl sokat mozog";
+"jumio_geolocation_determine_your_current_location" = "Ellenőrzés céljából meg kell határoznunk jelenlegi tartózkodási helyét.";
+"jumio_geolocation_error_header" = "Helyhozzáférés engedélyezése";
+"jumio_geolocation_loaders" = "Ellenőrzés céljából meg kell határoznunk az Ön jelenlegi tartózkodási helyét...";
+"jumio_geolocation_settings" = "Az ellenőrzés folytatásához nyissa meg az alkalmazás beállításait, és engedélyezze a helyhozzáférést";
 "jumio_id_confirm_button_confirm" = "Megerősítés";
 "jumio_id_confirm_paragraph" = "Ügyeljen arra, hogy az adatok tisztán láthatók és olvashatók-e.";
 "jumio_id_confirm_title" = "Erősítse meg a fényképet";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Lefényképezve";
 "jumio_id_scan_prompt_center_id" = "Igazítsa középre a dokumentumot";
 "jumio_id_scan_prompt_flip_to_back" = "Fordítsa át a HÁTULSÓ oldalára";
+"jumio_id_scan_prompt_hold_parallel" = "Tartsa párhuzamosan az igazolványt";
 "jumio_id_scan_prompt_hold_still" = "Tartsa mozdulatanul...";
 "jumio_id_scan_prompt_hold_straight" = "Tartsa egyenesen";
 "jumio_id_scan_prompt_move_closer" = "Mozgassa közelebb";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Újra próbálkozás";
 "jumio_id_scan_tips_focusing" = "Fókuszáljon a fényképre";
 "jumio_id_scan_tips_glare" = "Kerülje a tükröződést és a csillogást";
+"jumio_id_scan_tips_hold_parallel" = "Tartsa igazolványát a kamerával párhuzamosan";
 "jumio_id_scan_tips_lighting" = "Ne a sötétben készítsen képet";
 "jumio_id_scan_tips_placing" = "Helyezze az igazolványt egy sík felületre";
 "jumio_id_scan_tips_title" = "Tippek";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Válassza ki a személyazonosító okmány típusát";
 "jumio_selfiedone_ID_Found" = "Személyazonosító okmány megtalálva";
 "jumio_selfiedone_continue" = "Folytatás";
-"jumio_selfiedone_faster_verification_subtitle" = "Ha már igazolta személyazonosságát valamelyik ügyfelünknél, előfordulhat, hogy fel tudjuk használni egy korábban megadott azonosító okmányát.";
+"jumio_selfiedone_faster_verification_subtitle" = "Ha már igazolta személyazonosságát a Jumio segítségével, előfordulhat, hogy fel tudjuk használni egy korábban megadott azonosító okmányát.";
 "jumio_selfiedone_faster_verification_title" = "Válasszon gyorsabb hitelesítést";
 "jumio_selfiedone_no_scan_id_manually_button" = "Nem, okmány beolvasása manuálisan";
 "jumio_selfiedone_scan_ID_manually" = "Igazolvány manuális beolvasása";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Váltás a hátlapi kamerára";
 "jumio_switched_to_front_camera" = "Elülső kamerára váltva";
 "jumio_try_again" = "Próbálja meg újra";
+"jumio_voiceover_instruction_numbering" = "%li / %li";

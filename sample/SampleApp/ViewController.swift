@@ -100,6 +100,12 @@ extension ViewController: DefaultUI.Delegate {
             self?.performSegue(withIdentifier: Segue.result.rawValue, sender: result)
         })
     }
+
+    func defaultUI(didReceiveLogicalError logicalError: Jumio.LogicalError) {
+        let alert = UIAlertController(title: "Logical Error", message: "\(logicalError)", preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: "OK", style: .default))
+        (presentedViewController ?? self).present(alert, animated: true)
+    }
 }
 
 // MARK: - CustomUI.Delegate

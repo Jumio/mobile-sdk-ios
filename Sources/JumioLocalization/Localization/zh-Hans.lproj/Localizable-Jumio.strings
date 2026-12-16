@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "开启摄像头";
 "jumio_brazil_cnh_subtitle" = "要继续上传，请确保您已从政府官方应用程序下载数字驾照 PDF [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "上传 CNH Digital PDF";
+"jumio_bsn_scan_capture_page" = "拍摄带有二维码的页面";
+"jumio_bsn_scan_turn_page" = "翻到带有二维码的页面";
 "jumio_button_cancel" = "取消";
 "jumio_button_continue" = "继续";
+"jumio_button_open_settings" = "打开设置";
 "jumio_change_issuing_country" = "更改签发国家/地区";
 "jumio_choose_file_location" = "选择文件位置";
+"jumio_consent_given" = "已给予同意";
+"jumio_consent_not_given" = "未提供同意";
 "jumio_current_issuing_country" = "当前签发国家/地区: %@";
 "jumio_di_back_to_previous_step" = "您将返回上一步";
 "jumio_di_choose_digital_id" = "选择数字 ID";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "图像有反光";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "拍摄证件的背面图像";
 "jumio_error_instant_feedback_missing_back_title" = "缺少证件背面";
+"jumio_error_instant_feedback_missing_barcode_title" = "确保整个条形码清晰可见，并且没有反光。";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "拍摄证件的正面图像";
 "jumio_error_instant_feedback_missing_front_title" = "缺少证件正面";
 "jumio_error_instant_feedback_missing_part_doc_title" = "您的证件照片中没有验证所需的详细信息";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "光线过亮";
 "jumio_face_reject_title_too_dark" = "太暗";
 "jumio_face_reject_title_too_much_movement" = "动作太多";
+"jumio_geolocation_determine_your_current_location" = "我们需要确定您当前的位置以进行验证。";
+"jumio_geolocation_error_header" = "允许访问位置信息";
+"jumio_geolocation_loaders" = "出于验证目的，我们需要确定您当前的位置...";
+"jumio_geolocation_settings" = "如需继续验证，请打开您的应用设置并允许访问位置信息";
 "jumio_id_confirm_button_confirm" = "确认";
 "jumio_id_confirm_paragraph" = "请确保所有细节均清晰可见且可读";
 "jumio_id_confirm_title" = "确认您的照片";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "被捕获";
 "jumio_id_scan_prompt_center_id" = "将您的证件居中";
 "jumio_id_scan_prompt_flip_to_back" = "翻到背面";
+"jumio_id_scan_prompt_hold_parallel" = "保持证件平行";
 "jumio_id_scan_prompt_hold_still" = "保持不动...";
 "jumio_id_scan_prompt_hold_straight" = "保持笔直";
 "jumio_id_scan_prompt_move_closer" = "靠近一点";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "重试";
 "jumio_id_scan_tips_focusing" = "请确保照片对焦正确";
 "jumio_id_scan_tips_glare" = "避免反射和眩光";
+"jumio_id_scan_tips_hold_parallel" = "将证件与相机保持平行";
 "jumio_id_scan_tips_lighting" = "不要在黑暗中拍照";
 "jumio_id_scan_tips_placing" = "将身份证放置在平坦的表面";
 "jumio_id_scan_tips_title" = "提示";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "选择证件类型";
 "jumio_selfiedone_ID_Found" = "已找到身份证件";
 "jumio_selfiedone_continue" = "继续";
-"jumio_selfiedone_faster_verification_subtitle" = "如果您已经通过我们的任一客户验证了身份，我们也许能够使用您之前提供的身份证件。";
+"jumio_selfiedone_faster_verification_subtitle" = "如果您已经使用 Jumio 验证了身份，我们也许能够使用您之前提供的身份证件。";
 "jumio_selfiedone_faster_verification_title" = "选择更快速的验证";
 "jumio_selfiedone_no_scan_id_manually_button" = "不，手动扫描身份证件";
 "jumio_selfiedone_scan_ID_manually" = "手动扫描身份证件";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "已切换到后置摄像头";
 "jumio_switched_to_front_camera" = "已切换到前置摄像头";
 "jumio_try_again" = "请重试";
+"jumio_voiceover_instruction_numbering" = "%li / %li";

@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "ប្តូរកាមេរ៉ា";
 "jumio_brazil_cnh_subtitle" = "ដើម្បីបន្តអាប់ឡូដ ត្រូវប្រាកដថា អ្នកបានទាញយកប័ណ្ណបើកបរឌីជីថលជាទម្រង់ PDF ពីកម្មវិធីផ្លូវការរបស់រដ្ឋាភិបាល [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "អាប់ឡូដ CNH Digital PDF";
+"jumio_bsn_scan_capture_page" = "ថតទំព័រដែលមានកូដ QR";
+"jumio_bsn_scan_turn_page" = "បើកទៅទំព័រដែលមានកូដ QR";
 "jumio_button_cancel" = "បោះបង់";
 "jumio_button_continue" = "បន្ត";
+"jumio_button_open_settings" = "បើកការកំណត់";
 "jumio_change_issuing_country" = "ប្តូរប្រទេសដែលចេញអោយ";
 "jumio_choose_file_location" = "ជ្រើសរើស​ទីតាំង​ឯកសារ";
+"jumio_consent_given" = "បានផ្តល់ការយល់ព្រម";
+"jumio_consent_not_given" = "មិនបាន​ផ្ដល់​ការយល់ព្រម​ទេ";
 "jumio_current_issuing_country" = "ប្រទេស​ចេញ​ប័ណ្ណ​បច្ចុប្បន្ន៖ %@";
 "jumio_di_back_to_previous_step" = "អ្នកនឹងត្រូវត្រលប់ទៅកាន់ជំហានមុនវិញ";
 "jumio_di_choose_digital_id" = "ជ្រើសរើស ID ឌីជីថល";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "រូបភាពមានស្រមោល";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "ថតរូបភាពនៅផ្នែកខាងក្រោយនៃឯកសាររបស់អ្នក";
 "jumio_error_instant_feedback_missing_back_title" = "ផ្នែកខាងក្រោយនៃឯកសាររបស់អ្នកបាត់";
+"jumio_error_instant_feedback_missing_barcode_title" = "ត្រូវប្រាកដថាបាកូដទាំងមូលអាចមើលឃើញ ច្បាស់ និងមិនចំណាំងពន្លឺ។";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "ចាប់ផ្តិតយករូបភាពនៅផ្នែកខាងមុខនៃឯកសាររបស់អ្នក";
 "jumio_error_instant_feedback_missing_front_title" = "បាត់ផ្នែកខាងមុខនៃឯកសាររបស់អ្នក";
 "jumio_error_instant_feedback_missing_part_doc_title" = "រូបភាពនៃឯកសាររបស់អ្នកមិនបង្ហាញព័ត៌មានលម្អិតដែលត្រូវការសម្រាប់ការផ្ទៀងផ្ទាត់ទេ";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "ភ្លឺខ្លាំងពេក";
 "jumio_face_reject_title_too_dark" = "ងងឹតពេក";
 "jumio_face_reject_title_too_much_movement" = "មានចលនាច្រើនពេក";
+"jumio_geolocation_determine_your_current_location" = "យើងត្រូវកំណត់ទីតាំងបច្ចុប្បន្នរបស់អ្នកសម្រាប់គោលបំណងផ្ទៀងផ្ទាត់។";
+"jumio_geolocation_error_header" = "អនុញ្ញាតការចូលប្រើទីតាំង";
+"jumio_geolocation_loaders" = "យើងចាំបាច់ត្រូវកំណត់ទីតាំងបច្ចុប្បន្នរបស់អ្នកសម្រាប់គោលបំណងផ្ទៀងផ្ទាត់...";
+"jumio_geolocation_settings" = "ដើម្បីបន្តការផ្ទៀងផ្ទាត់ សូមបើកការកំណត់កម្មវិធីរបស់អ្នក និងអនុញ្ញាតការចូលប្រើទីតាំង";
 "jumio_id_confirm_button_confirm" = "បញ្ជាក់";
 "jumio_id_confirm_paragraph" = "ត្រូវប្រាកដថាព័ត៌មានលម្អិតអាចមើលឃើញច្បាស់ និងអានបាន";
 "jumio_id_confirm_title" = "បញ្ជាក់រូបថតរបស់អ្នក";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "បានថតរូប";
 "jumio_id_scan_prompt_center_id" = "ដាក់ឯកសារចំកណ្ដាល";
 "jumio_id_scan_prompt_flip_to_back" = "ត្រឡប់ទៅខាងក្រោយ";
+"jumio_id_scan_prompt_hold_parallel" = "កាន់អត្តសញ្ញាណប័ណ្ណឱ្យស្របគ្នា";
 "jumio_id_scan_prompt_hold_still" = "កាន់ឲ្យនឹង...";
 "jumio_id_scan_prompt_hold_straight" = "កាន់ឲ្យត្រង់";
 "jumio_id_scan_prompt_move_closer" = "ខិតឲ្យជិតជាងនេះ";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "សូមព្យាយាមម្ដងទៀត";
 "jumio_id_scan_tips_focusing" = "ត្រូវប្រាកដថាថតចំ";
 "jumio_id_scan_tips_glare" = "ចៀសវាងចំណាំងផ្លាត និងចាំងពន្លឺ";
+"jumio_id_scan_tips_hold_parallel" = "កាន់អត្តសញ្ញាណប័ណ្ណរបស់អ្នកឱ្យស្របនឹងកាមេរ៉ា";
 "jumio_id_scan_tips_lighting" = "កុំថតរូបក្នុងទីងងឹត";
 "jumio_id_scan_tips_placing" = "ដាក់អត្តសញ្ញាណប័ណ្ណលើផ្ទៃរាបស្មើ";
 "jumio_id_scan_tips_title" = "គន្លឹះ";
@@ -188,7 +200,7 @@
 "jumio_loaders_finishing_up" = "កំពុងបញ្ចប់...";
 "jumio_loaders_starting_camera" = "កំពុង​ចាប់ផ្តើម​កាមេរ៉ា...";
 "jumio_loaders_success" = "ជោគជ័យ";
-"jumio_loaders_this_will_take_a_moment" = "ការ​នេះ​នឹង​ใช้​ពេល​មួយ​ភ្លែត";
+"jumio_loaders_this_will_take_a_moment" = "សូមរង់ចាំបន្តិច";
 "jumio_loaders_working_on_it" = "កំពុងដំណើរការ...";
 "jumio_loading_title" = "កំពុងផ្ទុក";
 "jumio_nfc_button_skip" = "រំលង";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "ជ្រើសរើសប្រភេទឯកសារសម្គាល់ខ្លួន";
 "jumio_selfiedone_ID_Found" = "រកឃើញអត្តសញ្ញាណប័ណ្ណ";
 "jumio_selfiedone_continue" = "បន្ត";
-"jumio_selfiedone_faster_verification_subtitle" = "ប្រសិនបើអ្នកបានផ្ទៀងផ្ទាត់អត្តសញ្ញាណរបស់អ្នកជាមួយអតិថិជនណាមួយរបស់យើងរួចហើយ នោះយើងប្រហែលជាអាចប្រើឯកសារអត្តសញ្ញាណប័ណ្ណដែលអ្នកបានផ្តល់ពីមុន។";
+"jumio_selfiedone_faster_verification_subtitle" = "ប្រសិនបើអ្នកបានផ្ទៀងផ្ទាត់អត្តសញ្ញាណរបស់អ្នកដោយប្រើ Jumio រួចហើយ នោះយើងប្រហែលជាអាចប្រើឯកសារអត្តសញ្ញាណប័ណ្ណដែលអ្នកបានផ្តល់ពីមុន។";
 "jumio_selfiedone_faster_verification_title" = "ជ្រើសរើសការផ្ទៀងផ្ទាត់រហ័សជាងមុន";
 "jumio_selfiedone_no_scan_id_manually_button" = "ទេ ស្កេនអត្តសញ្ញាណប័ណ្ណដោយដៃ";
 "jumio_selfiedone_scan_ID_manually" = "ស្កេនអត្តសញ្ញាណប័ណ្ណដោយដៃ";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "បាន​ប្ដូរ​ទៅ​កាមេរ៉ា​ក្រោយ";
 "jumio_switched_to_front_camera" = "បាន​ប្ដូរ​ទៅ​កាមេរ៉ា​មុខ";
 "jumio_try_again" = "សូមព្យាយាមម្តងទៀត";
+"jumio_voiceover_instruction_numbering" = "%li / %li";

@@ -8,6 +8,56 @@ This section covers all technical changes that should be considered when updatin
 When updating your SDK version, **all** changes/updates made in in the meantime have to be taken into account and applied if necessary.
 **Example:** If you're updating from SDK version **3.7.2** to **3.9.2**, the changes outlined in **3.8.0, 3.9.0** and **3.9.1** are **still relevant**.
 
+## 4.20.0
+
+- The CocoaPods trunk has been made read-only by its maintainers, so new SDK versions can no longer be published to CocoaPods. Please use Swift Package Manager, Carthage or manual integration.
+
+#### Changes to Public API
+
+- Added `Jumio.Scan.Update.extractionProgress(Float)`
+- Added `Jumio.Credential.Part`
+  - `additionalPart(pageNumber:Int)`: This is the new scan part. A server-driven additional page captured after the main credential parts.
+- Added `Jumio.Controller.isLocationRequired`, which indicates if geolocation is required for the workflow.
+- Added `Jumio.Controller.startLocating(delegate: Jumio.Controller.LocationDelegate)`, which drives the iOS location permission dialog and collects the user's geolocation. Subsequent calls within the same SDK session immediately receive `.finished`.
+- Added `JumioLocationDelegate` (also available as `Jumio.Controller.LocationDelegate`) with `location(state: Jumio.LocationState, error: Jumio.LocationError?)`, called on the main actor. The state transitions from `.locating` to `.finished` or `.error`. `error` is only set for `.error`.
+- Added `Jumio.LocationState`
+  - `locating`
+  - `finished`
+  - `error`
+- Added `Jumio.LocationError`
+  - `permissionDenied`
+  - `deviceLocationDisabled`
+  - `timeout`
+  - `failed`
+- Added optional `JumioDefaultUIDelegate.jumio(sdk: Jumio.SDK, logicalError: Jumio.LogicalError)`, called on the main actor when a logical error occurs during the Default UI flow. A default empty implementation is provided.
+
+#### Custom UI
+
+- If `Jumio.Controller.isLocationRequired` is `true`, `startLocating(delegate:)` has to finish with `.finished` before a credential is started. Otherwise starting the credential fails with the `geoLocationRequired` logical error.
+- `Jumio.Scan.Update` and `Jumio.Credential.Part` have new cases. Make sure that `switch` statements over these enums handle them.
+
+#### Logical Errors
+
+- Added `geoLocationRequired` when a credential is started in location mode before `startLocating(delegate:)` has completed.
+
+#### Localization Keys
+
+The following keys have been added:
+
+- `jumio_error_instant_feedback_missing_barcode_title`
+- `jumio_bsn_scan_turn_page`
+- `jumio_bsn_scan_capture_page`
+- `jumio_voiceover_instruction_numbering`
+
+#### Reject Reasons
+
+- Added `218 missingBarcode` to `Jumio.RejectReason`.
+
+#### Customization options
+
+- Added `Jumio.Theme.ScanView.loadingbarForeground`
+- Added `Jumio.Theme.ScanView.loadingbarBackground`
+
 ## 4.19.0
 
 - Increased minimum iOS version to 15.0.

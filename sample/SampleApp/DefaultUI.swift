@@ -9,6 +9,7 @@ import Jumio
 
 protocol DefaultUIDelegate: AnyObject {
     func defaultUIDidFinish(with result: Jumio.Result)
+    func defaultUI(didReceiveLogicalError logicalError: Jumio.LogicalError)
 }
 
 class DefaultUI {
@@ -49,5 +50,9 @@ class DefaultUI {
 extension DefaultUI: Jumio.DefaultUIDelegate {
     func jumio(sdk: Jumio.SDK, finished result: Jumio.Result) {
         delegate?.defaultUIDidFinish(with: result)
+    }
+
+    func jumio(sdk: Jumio.SDK, logicalError: Jumio.LogicalError) {
+        delegate?.defaultUI(didReceiveLogicalError: logicalError)
     }
 }

@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Alihkan kamera";
 "jumio_brazil_cnh_subtitle" = "Untuk melanjutkan pengunggahan, pastikan Anda telah mengunduh PDF lisensi driver digital dari aplikasi resmi pemerintah [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Unggah PDF CNH Digital";
+"jumio_bsn_scan_capture_page" = "Ambil foto halaman dengan kode QR";
+"jumio_bsn_scan_turn_page" = "Buka halaman dengan kode QR";
 "jumio_button_cancel" = "Batal";
 "jumio_button_continue" = "Lanjutkan";
+"jumio_button_open_settings" = "Buka pengaturan";
 "jumio_change_issuing_country" = "Ubah Negara Penerbit";
 "jumio_choose_file_location" = "Pilih lokasi file";
+"jumio_consent_given" = "Persetujuan diberikan";
+"jumio_consent_not_given" = "Persetujuan tidak diberikan";
 "jumio_current_issuing_country" = "Negara Penerbit Saat Ini: %@";
 "jumio_di_back_to_previous_step" = "Anda akan diarahkan kembali ke langkah sebelumnya";
 "jumio_di_choose_digital_id" = "Pilih ID Digital";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Gambar memiliki bayangan";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Ambil gambar sisi belakang dari dokumen Anda";
 "jumio_error_instant_feedback_missing_back_title" = "Sisi belakang dari dokumen Anda tidak ditemukan";
+"jumio_error_instant_feedback_missing_barcode_title" = "Pastikan seluruh kode batang terlihat, jelas, dan bebas dari pantulan cahaya.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Ambil gambar sisi depan dari dokumen Anda";
 "jumio_error_instant_feedback_missing_front_title" = "Sisi depan dari dokumen Anda tidak ditemukan";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Gambar dokumen Anda tidak menunjukkan detail yang diperlukan untuk verifikasi";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Terlalu terang";
 "jumio_face_reject_title_too_dark" = "Terlalu gelap";
 "jumio_face_reject_title_too_much_movement" = "Terlalu banyak gerakan";
+"jumio_geolocation_determine_your_current_location" = "Kami perlu menentukan lokasi Anda saat ini untuk tujuan verifikasi.";
+"jumio_geolocation_error_header" = "Izinkan akses lokasi";
+"jumio_geolocation_loaders" = "Kami perlu menentukan lokasi Anda saat ini untuk tujuan verifikasi...";
+"jumio_geolocation_settings" = "Untuk melanjutkan verifikasi, buka pengaturan aplikasi Anda dan izinkan akses lokasi";
 "jumio_id_confirm_button_confirm" = "Konfirmasi";
 "jumio_id_confirm_paragraph" = "Pastikan detail terlihat jelas dan dapat dibaca";
 "jumio_id_confirm_title" = "Konfirmasi foto Anda";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Ditangkap";
 "jumio_id_scan_prompt_center_id" = "Posisikan dokumen Anda di tengah";
 "jumio_id_scan_prompt_flip_to_back" = "Balik ke sisi BELAKANG";
+"jumio_id_scan_prompt_hold_parallel" = "Jaga ID tetap sejajar";
 "jumio_id_scan_prompt_hold_still" = "Tahan terus...";
 "jumio_id_scan_prompt_hold_straight" = "Tegakkan badan";
 "jumio_id_scan_prompt_move_closer" = "Merapat";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Coba lagi";
 "jumio_id_scan_tips_focusing" = "Pastikan foto fokus";
 "jumio_id_scan_tips_glare" = "Hindari pantulan dan cahaya silau";
+"jumio_id_scan_tips_hold_parallel" = "Pegang kartu identitas Anda sejajar dengan kamera";
 "jumio_id_scan_tips_lighting" = "Jangan ambil gambar dalam gelap";
 "jumio_id_scan_tips_placing" = "Letakkan dokumen ID di permukaan datar";
 "jumio_id_scan_tips_title" = "Tips";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Pilih jenis tanda pengenal";
 "jumio_selfiedone_ID_Found" = "ID ditemukan";
 "jumio_selfiedone_continue" = "Lanjutkan";
-"jumio_selfiedone_faster_verification_subtitle" = "Jika Anda telah memverifikasi identitas Anda dengan salah satu pelanggan kami, kami mungkin dapat menggunakan dokumen tanda pengenal yang Anda berikan sebelumnya.";
+"jumio_selfiedone_faster_verification_subtitle" = "Jika Anda telah memverifikasi identitas menggunakan Jumio, kami mungkin dapat menggunakan dokumen tanda pengenal yang Anda berikan sebelumnya.";
 "jumio_selfiedone_faster_verification_title" = "Pilih Verifikasi yang Lebih Cepat";
 "jumio_selfiedone_no_scan_id_manually_button" = "Tidak, Pindai ID Secara Manual";
 "jumio_selfiedone_scan_ID_manually" = "Pindai ID Secara Manual";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Beralih ke kamera belakang";
 "jumio_switched_to_front_camera" = "Beralih ke kamera depan";
 "jumio_try_again" = "Harap coba lagi";
+"jumio_voiceover_instruction_numbering" = "%li dari %li";

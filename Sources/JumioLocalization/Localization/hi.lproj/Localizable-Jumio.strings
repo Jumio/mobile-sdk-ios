@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "कैमरा स्विच करें";
 "jumio_brazil_cnh_subtitle" = "अपलोड जारी रखने के लिए, सुनिश्चित करें कि आपने ऑफिशियल सरकारी एप्लिकेशन [({Carteira Digital de Trânsito})] से डिजिटल ड्राइविंग लाइसेंस की PDF डाउनलोड की है";
 "jumio_brazil_cnh_upload_button" = "CNH Digital PDF अपलोड करें";
+"jumio_bsn_scan_capture_page" = "QR कोड वाले पेज की फ़ोटो लें";
+"jumio_bsn_scan_turn_page" = "QR कोड वाले पेज पर जाएं";
 "jumio_button_cancel" = "रद्द करें";
 "jumio_button_continue" = "जारी रखें";
+"jumio_button_open_settings" = "सेटिंग्स खोलें";
 "jumio_change_issuing_country" = "जारी करने वाला देश बदलें";
 "jumio_choose_file_location" = "फ़ाइल की जगह चुनें";
+"jumio_consent_given" = "सहमति दी गई";
+"jumio_consent_not_given" = "सहमति नहीं दी गई";
 "jumio_current_issuing_country" = "वर्तमान जारीकर्ता देश: %@";
 "jumio_di_back_to_previous_step" = "आपको पिछले चरण पर वापस भेज दिया जाएगा";
 "jumio_di_choose_digital_id" = "डिजिटल ID चुनें";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "छवि में प्रतिबिंब हैं";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "अपने दस्तावेज़ के पीछे की ओर की एक छवि कैप्चर करें";
 "jumio_error_instant_feedback_missing_back_title" = "आपके दस्तावेज़ का पिछला भाग अनुपलब्ध है";
+"jumio_error_instant_feedback_missing_barcode_title" = "सुनिश्चित करें कि पूरा बारकोड दिखाई दे रहा है, साफ़ है और उस पर कोई चमक नहीं है।";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "अपने दस्तावेज़ के सामने की ओर की एक छवि कैप्चर करें";
 "jumio_error_instant_feedback_missing_front_title" = "आपके दस्तावेज़ का अगला भाग अनुपलब्ध है";
 "jumio_error_instant_feedback_missing_part_doc_title" = "आपके दस्तावेज़ की तस्वीर सत्यापन के लिए आवश्यक विवरण नहीं दिखाती है";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "बहुत ज़्यादा रौशनी";
 "jumio_face_reject_title_too_dark" = "बहुत ज़्यादा अँधेरा";
 "jumio_face_reject_title_too_much_movement" = "बहुत ज़्यादा हलचल";
+"jumio_geolocation_determine_your_current_location" = "सत्यापन के उद्देश्यों के लिए हमें आपका वर्तमान स्थान निर्धारित करने की आवश्यकता है।";
+"jumio_geolocation_error_header" = "लोकेशन एक्सेस की अनुमति दें";
+"jumio_geolocation_loaders" = "हमें सत्यापन के प्रयोजनों के लिए आपका वर्तमान स्थान निर्धारित करने की आवश्यकता है...";
+"jumio_geolocation_settings" = "सत्यापन जारी रखने के लिए, अपने ऐप की सेटिंग खोलें और लोकेशन ऐक्सेस की अनुमति दें";
 "jumio_id_confirm_button_confirm" = "पुष्टि करें";
 "jumio_id_confirm_paragraph" = "सुनिश्चित करें कि विवरण स्पष्ट रूप से दिखाई दे रहे हैं और पढ़ने योग्य हैं";
 "jumio_id_confirm_title" = "अपनी तस्वीर की पुष्टि करें";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "कैप्चर किया गया";
 "jumio_id_scan_prompt_center_id" = "अपने दस्तावेज़ को बीच में रखें";
 "jumio_id_scan_prompt_flip_to_back" = "पीछे की ओर पलटें";
+"jumio_id_scan_prompt_hold_parallel" = "आईडी को समानांतर रखें";
 "jumio_id_scan_prompt_hold_still" = "स्थिर पकड़ें...";
 "jumio_id_scan_prompt_hold_straight" = "सीधे पकड़ें";
 "jumio_id_scan_prompt_move_closer" = "पास ले जाएँ";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "पुन: प्रयास करें";
 "jumio_id_scan_tips_focusing" = "सुनिश्चित करें कि फ़ोटो फ़ोकस में है";
 "jumio_id_scan_tips_glare" = "प्रतिबिंब और उग्र प्रकाश से बचें";
+"jumio_id_scan_tips_hold_parallel" = "अपनी आईडी को कैमरे के समानांतर रखें";
 "jumio_id_scan_tips_lighting" = "अंधेरे में तस्वीर न लें";
 "jumio_id_scan_tips_placing" = "आईडी को समतल सतह पर रखें";
 "jumio_id_scan_tips_title" = "टिप्स";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "आईडी का प्रकार चुनें";
 "jumio_selfiedone_ID_Found" = "आईडी मिल गया";
 "jumio_selfiedone_continue" = "जारी रखें";
-"jumio_selfiedone_faster_verification_subtitle" = "अगर आपने पहले ही हमारे किसी ग्राहक के साथ अपनी पहचान सत्यापित कर ली है, तो हम आपके द्वारा पहले प्रदान किए गए आईडी दस्तावेज़ का उपयोग करने में सक्षम हो सकते हैं।";
+"jumio_selfiedone_faster_verification_subtitle" = "अगर आपने Jumio का उपयोग करके पहले ही अपनी पहचान सत्यापित कर ली है, तो हम आपके द्वारा पहले प्रदान किए गए आईडी दस्तावेज़ का उपयोग कर सकते हैं।";
 "jumio_selfiedone_faster_verification_title" = "तेज़ सत्यापन चुनें";
 "jumio_selfiedone_no_scan_id_manually_button" = "नहीं, आईडी मैन्युअल रूप से स्कैन करें";
 "jumio_selfiedone_scan_ID_manually" = "आईडी को मैनुअली स्कैन करें";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "बैक कैमरे पर स्विच किया गया";
 "jumio_switched_to_front_camera" = "फ़्रंट कैमरे पर स्विच किया गया";
 "jumio_try_again" = "पुन: प्रयास करें";
+"jumio_voiceover_instruction_numbering" = "%li / %li";

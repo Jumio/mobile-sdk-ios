@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Schakel camera";
 "jumio_brazil_cnh_subtitle" = "Om verder te gaan met uploaden, moet je ervoor zorgen dat je een pdf van het digitale rijbewijs hebt gedownload van de officiële overheidsapplicatie [({Carteira Digital de Trânsito})].";
 "jumio_brazil_cnh_upload_button" = "CNH Digital-pdf uploaden";
+"jumio_bsn_scan_capture_page" = "Maak een foto van de pagina met de QR-code";
+"jumio_bsn_scan_turn_page" = "Blader naar de pagina met de QR-code";
 "jumio_button_cancel" = "Annuleer";
 "jumio_button_continue" = "Doorgaan";
+"jumio_button_open_settings" = "Instellingen openen";
 "jumio_change_issuing_country" = "Wijzig land van uitgifte";
 "jumio_choose_file_location" = "Kies bestandslocatie";
+"jumio_consent_given" = "Toestemming gegeven";
+"jumio_consent_not_given" = "Toestemming niet gegeven";
 "jumio_current_issuing_country" = "Huidig land van uitgifte: %@";
 "jumio_di_back_to_previous_step" = "Je wordt teruggeleid naar de vorige stap";
 "jumio_di_choose_digital_id" = "Kies digitale ID";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "De afbeelding heeft reflecties";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Maak een foto van de achterkant van uw document";
 "jumio_error_instant_feedback_missing_back_title" = "De achterkant van uw document ontbreekt";
+"jumio_error_instant_feedback_missing_barcode_title" = "Zorg ervoor dat de volledige streepjescode zichtbaar, scherp en vrij van schitteringen is.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Maak een foto van de voorkant van uw document";
 "jumio_error_instant_feedback_missing_front_title" = "De voorkant van uw document ontbreekt";
 "jumio_error_instant_feedback_missing_part_doc_title" = "De afbeelding van uw document bevat niet de details die nodig zijn voor verificatie";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Te veel licht";
 "jumio_face_reject_title_too_dark" = "Te donker";
 "jumio_face_reject_title_too_much_movement" = "Te veel beweging";
+"jumio_geolocation_determine_your_current_location" = "We moeten uw huidige locatie bepalen voor verificatiedoeleinden.";
+"jumio_geolocation_error_header" = "Locatietoegang toestaan";
+"jumio_geolocation_loaders" = "We moeten uw huidige locatie bepalen voor verificatiedoeleinden...";
+"jumio_geolocation_settings" = "Om door te gaan met de verificatie, opent u de app-instellingen en staat u toegang tot de locatie toe";
 "jumio_id_confirm_button_confirm" = "Bevestigen";
 "jumio_id_confirm_paragraph" = "Zorg ervoor dat de details duidelijk zichtbaar en leesbaar zijn";
 "jumio_id_confirm_title" = "Bevestig uw foto";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Gevangen genomen";
 "jumio_id_scan_prompt_center_id" = "Centreer uw document";
 "jumio_id_scan_prompt_flip_to_back" = "Draai naar de ACHTERKANT";
+"jumio_id_scan_prompt_hold_parallel" = "Houd uw ID parallel";
 "jumio_id_scan_prompt_hold_still" = "Niet bewegen...";
 "jumio_id_scan_prompt_hold_straight" = "Recht houden";
 "jumio_id_scan_prompt_move_closer" = "Kom dichterbij";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Probeer het opnieuw";
 "jumio_id_scan_tips_focusing" = "Zorg ervoor dat de foto scherp is";
 "jumio_id_scan_tips_glare" = "Vermijd reflecties en verblinding";
+"jumio_id_scan_tips_hold_parallel" = "Houd uw identiteitsbewijs evenwijdig aan de camera";
 "jumio_id_scan_tips_lighting" = "Maak geen foto in het donker";
 "jumio_id_scan_tips_placing" = "Leg het identiteitsbewijs op een vlakke ondergrond";
 "jumio_id_scan_tips_title" = "Tips";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Selecteer type identiteitsbewijs";
 "jumio_selfiedone_ID_Found" = "ID-bewijs gevonden";
 "jumio_selfiedone_continue" = "Doorgaan";
-"jumio_selfiedone_faster_verification_subtitle" = "Als u uw identiteit al heeft geverifieerd bij een van onze klanten, kunnen we mogelijk een identiteitsbewijs gebruiken dat u eerder heeft verstrekt.";
+"jumio_selfiedone_faster_verification_subtitle" = "Als u uw identiteit al heeft geverifieerd met Jumio, kunnen we mogelijk een identiteitsbewijs gebruiken dat u eerder heeft verstrekt.";
 "jumio_selfiedone_faster_verification_title" = "Kies voor een snellere verificatie";
 "jumio_selfiedone_no_scan_id_manually_button" = "Nee, scan ID handmatig";
 "jumio_selfiedone_scan_ID_manually" = "ID handmatig scannen";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Overgeschakeld naar de camera aan de achterkant";
 "jumio_switched_to_front_camera" = "Overgeschakeld naar de camera aan de voorzijde";
 "jumio_try_again" = "Probeer het nog eens";
+"jumio_voiceover_instruction_numbering" = "%li van %li";

@@ -38,6 +38,7 @@ The following table is a visual representation of the SDK 4.x.x version life-cyc
 
 | Version |      Release      |  End of Support   |    End of Life    |
 | :-----: | :---------------: | :---------------: | :---------------: |
+| 4.20.0  | 18 December 2026  | 18 September 2027 | 18 December 2028  |
 | 4.19.0  | 17 September 2026 |   17 June 2027    | 17 September 2028 |
 | 4.18.0  |   10 July 2026    |   10 April 2027   |   10 July 2028    |
 | 4.17.2  |    19 May 2026    | 16 December 2026  |   16 March 2028   |

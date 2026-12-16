@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Promijeni kameru";
 "jumio_brazil_cnh_subtitle" = "Da biste nastavili s prijenosom, provjerite jeste li preuzeli PDF digitalne vozačke dozvole iz službene državne aplikacije [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Prenesi CNH Digital PDF";
+"jumio_bsn_scan_capture_page" = "Snimite stranicu s QR kodom";
+"jumio_bsn_scan_turn_page" = "Okrenite na stranicu s QR kodom";
 "jumio_button_cancel" = "Otkaži";
 "jumio_button_continue" = "Nastavi";
+"jumio_button_open_settings" = "Otvori postavke";
 "jumio_change_issuing_country" = "Promijeni zemlju izdavanja";
 "jumio_choose_file_location" = "Odaberite lokaciju datoteke";
+"jumio_consent_given" = "Privola je dana";
+"jumio_consent_not_given" = "Privola nije dana";
 "jumio_current_issuing_country" = "Trenutačna zemlja izdavanja: %@";
 "jumio_di_back_to_previous_step" = "Bit ćete vraćeni na prethodni korak";
 "jumio_di_choose_digital_id" = "Odaberite digitalni ID";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Slika ima odsjaj";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Snimite sliku poleđine dokumenta";
 "jumio_error_instant_feedback_missing_back_title" = "Nedostaje poleđina dokumenta";
+"jumio_error_instant_feedback_missing_barcode_title" = "Provjerite je li cijeli crtični kod vidljiv, jasan i bez odsjaja.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Snimite sliku prednje strane dokumenta";
 "jumio_error_instant_feedback_missing_front_title" = "Nedostaje prednja strana dokumenta";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Slika vašeg dokumenta ne prikazuje pojedinosti potrebne za provjeru";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Presvijetlo";
 "jumio_face_reject_title_too_dark" = "Pretamno";
 "jumio_face_reject_title_too_much_movement" = "Objekt nije statičan";
+"jumio_geolocation_determine_your_current_location" = "Moramo utvrditi vašu trenutačnu lokaciju u svrhu provjere.";
+"jumio_geolocation_error_header" = "Dopustite pristup lokaciji";
+"jumio_geolocation_loaders" = "Moramo utvrditi vašu trenutnu lokaciju u svrhu provjere...";
+"jumio_geolocation_settings" = "Da biste nastavili s provjerom, otvorite postavke aplikacije i dopustite pristup lokaciji";
 "jumio_id_confirm_button_confirm" = "Potvrdi";
 "jumio_id_confirm_paragraph" = "Pazite da su svi detalji vidljivi i čitljivi";
 "jumio_id_confirm_title" = "Potvrdi svoju fotografiju";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Zahvaćeno";
 "jumio_id_scan_prompt_center_id" = "Centrirajte dokument";
 "jumio_id_scan_prompt_flip_to_back" = "Okrenite na POLEĐINU";
+"jumio_id_scan_prompt_hold_parallel" = "Držite dokument paralelno";
 "jumio_id_scan_prompt_hold_still" = "Budite mirni...";
 "jumio_id_scan_prompt_hold_straight" = "Držite se uspravno";
 "jumio_id_scan_prompt_move_closer" = "Priđite bliže";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Pokušajte ponovno";
 "jumio_id_scan_tips_focusing" = "Provjerite je li fotografija u fokusu";
 "jumio_id_scan_tips_glare" = "Izbjegavajte refleksije i odsjaj";
+"jumio_id_scan_tips_hold_parallel" = "Držite identifikacijski dokument paralelno s kamerom";
 "jumio_id_scan_tips_lighting" = "Ne slikajte se u mraku";
 "jumio_id_scan_tips_placing" = "Stavite identifikacijski dokument na ravnu površinu";
 "jumio_id_scan_tips_title" = "Savjeti";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Odaberite vrstu osobnog dokumenta";
 "jumio_selfiedone_ID_Found" = "Pronađen identifikacijski dokument";
 "jumio_selfiedone_continue" = "Nastavi";
-"jumio_selfiedone_faster_verification_subtitle" = "Ako ste već potvrdili svoj identitet kod jednog od naših klijenata, možda ćemo moći upotrijebiti osobni dokument koji ste prethodno ustupili.";
+"jumio_selfiedone_faster_verification_subtitle" = "Ako ste već potvrdili svoj identitet pomoću Jumija, možda ćemo moći upotrijebiti osobni dokument koji ste prethodno ustupili.";
 "jumio_selfiedone_faster_verification_title" = "Odaberite bržu provjeru";
 "jumio_selfiedone_no_scan_id_manually_button" = "Ne, skeniraj dokument ručno";
 "jumio_selfiedone_scan_ID_manually" = "Ručno skeniraj osobni dokument";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Prebačeno na stražnju kameru";
 "jumio_switched_to_front_camera" = "Prebačeno na prednju kameru";
 "jumio_try_again" = "Pokušajte ponovno";
+"jumio_voiceover_instruction_numbering" = "%li od %li";

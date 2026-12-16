@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Cambiar cámara";
 "jumio_brazil_cnh_subtitle" = "Para continuar con el proceso, asegurate de haber descargado el PDF de la licencia de conducir digital de la aplicación oficial del gobierno [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Subir el PDF de CNH Digital";
+"jumio_bsn_scan_capture_page" = "Capture la página con el código QR";
+"jumio_bsn_scan_turn_page" = "Pase a la página con el código QR";
 "jumio_button_cancel" = "Cancelar";
 "jumio_button_continue" = "Continuar";
+"jumio_button_open_settings" = "Abrir configuración";
 "jumio_change_issuing_country" = "Cambiar país de emisión";
 "jumio_choose_file_location" = "Elige la ubicación del archivo";
+"jumio_consent_given" = "Consentimiento otorgado";
+"jumio_consent_not_given" = "Consentimiento no otorgado";
 "jumio_current_issuing_country" = "País de emisión actual: %@";
 "jumio_di_back_to_previous_step" = "Volverá al paso anterior";
 "jumio_di_choose_digital_id" = "Elegir ID digital";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "La imagen tiene reflejos";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Haga una foto de la parte trasera de su documento";
 "jumio_error_instant_feedback_missing_back_title" = "Falta la parte trasera de su documento";
+"jumio_error_instant_feedback_missing_barcode_title" = "Asegúrese de que el código de barras completo sea visible, claro y no tenga reflejos.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Haga una foto de la parte delantera de su documento";
 "jumio_error_instant_feedback_missing_front_title" = "Falta la parte delantera de su documento";
 "jumio_error_instant_feedback_missing_part_doc_title" = "La imagen de su documento no muestra los detalles necesarios para la verificación";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Demasiada luz";
 "jumio_face_reject_title_too_dark" = "Demasiada oscuridad";
 "jumio_face_reject_title_too_much_movement" = "Demasiado movimiento";
+"jumio_geolocation_determine_your_current_location" = "Necesitamos determinar su ubicación actual para fines de verificación.";
+"jumio_geolocation_error_header" = "Permitir acceso a la ubicación";
+"jumio_geolocation_loaders" = "Necesitamos determinar su ubicación actual para fines de verificación...";
+"jumio_geolocation_settings" = "Para continuar con la verificación, abra los ajustes de la aplicación y permita el acceso a la ubicación";
 "jumio_id_confirm_button_confirm" = "Confirmar";
 "jumio_id_confirm_paragraph" = "Asegúrese de que los datos sean claramente visibles y legibles";
 "jumio_id_confirm_title" = "Confirme la foto";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Capturado";
 "jumio_id_scan_prompt_center_id" = "Centre su documento";
 "jumio_id_scan_prompt_flip_to_back" = "Dar la vuelta a la PARTE TRASERA";
+"jumio_id_scan_prompt_hold_parallel" = "Mantenga el documento paralelo";
 "jumio_id_scan_prompt_hold_still" = "No se mueva...";
 "jumio_id_scan_prompt_hold_straight" = "Mantenga una postura recta";
 "jumio_id_scan_prompt_move_closer" = "Acérquese";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Volver a intentarlo";
 "jumio_id_scan_tips_focusing" = "Asegúrese de que la foto esté enfocada";
 "jumio_id_scan_tips_glare" = "Evite los reflejos y el deslumbramiento";
+"jumio_id_scan_tips_hold_parallel" = "Mantenga su documento de identidad paralelo a la cámara";
 "jumio_id_scan_tips_lighting" = "No tome fotos en la oscuridad";
 "jumio_id_scan_tips_placing" = "Coloque la identificación sobre una superficie plana";
 "jumio_id_scan_tips_title" = "Consejos";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Seleccione el tipo de documento de identidad";
 "jumio_selfiedone_ID_Found" = "Documento de identidad encontrado";
 "jumio_selfiedone_continue" = "Continuar";
-"jumio_selfiedone_faster_verification_subtitle" = "Si ya ha verificado su identidad con uno de nuestros clientes, es posible que podamos usar un documento de identidad que haya proporcionado anteriormente.";
+"jumio_selfiedone_faster_verification_subtitle" = "Si ya ha verificado su identidad mediante Jumio, es posible que podamos usar un documento de identidad que haya proporcionado anteriormente.";
 "jumio_selfiedone_faster_verification_title" = "Elija una verificación más rápida";
 "jumio_selfiedone_no_scan_id_manually_button" = "No, escanear identificación manualmente";
 "jumio_selfiedone_scan_ID_manually" = "Escanear ID manualmente";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Se ha cambiado a la cámara trasera";
 "jumio_switched_to_front_camera" = "Se ha cambiado a la cámara frontal";
 "jumio_try_again" = "Inténtelo de nuevo";
+"jumio_voiceover_instruction_numbering" = "%li de %li";

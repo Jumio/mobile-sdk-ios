@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Vaihda kameraa";
 "jumio_brazil_cnh_subtitle" = "Varmista, että olet ladannut digitaalisen ajokortin PDF-tiedoston valtion virallisesta sovelluksesta [({Carteira Digital de Trânsito})], jotta voit jatkaa lähettämistä";
 "jumio_brazil_cnh_upload_button" = "Lähetä CNH Digital -PDF";
+"jumio_bsn_scan_capture_page" = "Ota kuva sivusta, jossa on QR-koodi";
+"jumio_bsn_scan_turn_page" = "Käännä sivulle, jolla on QR-koodi";
 "jumio_button_cancel" = "Peruuta";
 "jumio_button_continue" = "Jatka";
+"jumio_button_open_settings" = "Avaa asetukset";
 "jumio_change_issuing_country" = "Vaihda myöntäjämaa";
 "jumio_choose_file_location" = "Valitse tiedoston sijainti";
+"jumio_consent_given" = "Suostumus annettu";
+"jumio_consent_not_given" = "Suostumusta ei ole annettu";
 "jumio_current_issuing_country" = "Nykyinen myöntäjämaa: %@";
 "jumio_di_back_to_previous_step" = "Sinut palautetaan edelliseen vaiheeseen";
 "jumio_di_choose_digital_id" = "Valitse digitaalinen tunnus";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Kuvassa on heijastumia";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Ota kuva asiakirjan kääntöpuolesta";
 "jumio_error_instant_feedback_missing_back_title" = "Asiakirjan kääntöpuoli puuttuu";
+"jumio_error_instant_feedback_missing_barcode_title" = "Varmista, että viivakoodi näkyy kokonaan, on tarkka ja ettei siinä ole heijastuksia.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Ota kuva asiakirjan etupuolesta";
 "jumio_error_instant_feedback_missing_front_title" = "Asiakirjan etupuoli puuttuu";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Asiakirjan kuvassa ei näy kaikkia vahvistamiseen vaadittavia tietoja";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Liikaa valoa";
 "jumio_face_reject_title_too_dark" = "Liian pimeää";
 "jumio_face_reject_title_too_much_movement" = "Liikaa liikettä";
+"jumio_geolocation_determine_your_current_location" = "Meidän on määritettävä nykyinen sijaintisi vahvistustarkoituksia varten.";
+"jumio_geolocation_error_header" = "Salli sijainnin käyttö";
+"jumio_geolocation_loaders" = "Meidän on selvitettävä nykyinen sijaintisi vahvistusta varten...";
+"jumio_geolocation_settings" = "Jatkaaksesi vahvistusta, avaa sovelluksen asetukset ja salli sijainnin käyttö";
 "jumio_id_confirm_button_confirm" = "Vahvista";
 "jumio_id_confirm_paragraph" = "Varmista, että tiedot ovat selkeästi näkyvissä ja luettavissa";
 "jumio_id_confirm_title" = "Vahvista valokuvasi";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Tallennettu";
 "jumio_id_scan_prompt_center_id" = "Keskitä asiakirjasi";
 "jumio_id_scan_prompt_flip_to_back" = "Käännä KÄÄNTÖPUOLELLE";
+"jumio_id_scan_prompt_hold_parallel" = "Pidä henkilötodistus suorassa";
 "jumio_id_scan_prompt_hold_still" = "Pitele paikoillaan...";
 "jumio_id_scan_prompt_hold_straight" = "Pitele suorassa";
 "jumio_id_scan_prompt_move_closer" = "Siirrä lähemmäksi";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Yritä uudelleen";
 "jumio_id_scan_tips_focusing" = "Varmista, että kuva on tarkennettu";
 "jumio_id_scan_tips_glare" = "Vältä heijastuksia ja häikäisyä";
+"jumio_id_scan_tips_hold_parallel" = "Pidä henkilöllisyystodistuksesi samansuuntaisena kameran kanssa";
 "jumio_id_scan_tips_lighting" = "Älä ota kuvaa hämärässä";
 "jumio_id_scan_tips_placing" = "Aseta henkilöllisyystodistus tasaiselle alustalle";
 "jumio_id_scan_tips_title" = "Vinkkejä";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Valitse henkilöllisyystodistuksen tyyppi";
 "jumio_selfiedone_ID_Found" = "Henkilötodistus löytyi";
 "jumio_selfiedone_continue" = "Jatka";
-"jumio_selfiedone_faster_verification_subtitle" = "Jos olet jo vahvistanut henkilöllisyytesi jollakin asiakkaistamme, voimme ehkä käyttää aiemmin toimittamaasi henkilöllisyystodistusta.";
+"jumio_selfiedone_faster_verification_subtitle" = "Jos olet jo vahvistanut henkilöllisyytesi Jumion avulla, voimme ehkä käyttää aiemmin toimittamaasi henkilöllisyystodistusta.";
 "jumio_selfiedone_faster_verification_title" = "Valitse nopeampi vahvistus";
 "jumio_selfiedone_no_scan_id_manually_button" = "Ei, skannaa henkilöllisyystodistus manuaalisesti";
 "jumio_selfiedone_scan_ID_manually" = "Skannaa henkilötodistus manuaalisesti";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Vaihdettu takakameraan";
 "jumio_switched_to_front_camera" = "Vaihdettu etukameraan";
 "jumio_try_again" = "Yritä uudelleen";
+"jumio_voiceover_instruction_numbering" = "%li / %li";

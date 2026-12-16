@@ -11,7 +11,7 @@ protocol ControllerHandlingDelegate: AnyObject {
     func controller(overview: [String])
     func controller(displayError: Jumio.Error)
     func controller(finished result: Jumio.Result)
-    
+    func controller(locationStateChanged: Jumio.LocationState, error: Jumio.LocationError?)
     func controller(initialized credentialHandling: CredentialHandling)
 }
 
@@ -24,6 +24,8 @@ class ControllerHandling {
     
     private var controller: Jumio.Controller?
     private var credentialInformations: [Jumio.Credential.Info]?
+    private var isLocating = false
+    private var hasPendingCredentialStart = false
     
     // MARK: - Functions
     func start(sdk: Jumio.SDK?) {
@@ -35,6 +37,17 @@ class ControllerHandling {
     }
     
     func startNextCredential(previousInfo: Jumio.Credential.Info? = nil) {
+        if previousInfo == nil {
+            startLocatingIfRequired()
+            guard !isLocating else {
+                hasPendingCredentialStart = true
+                return
+            }
+        }
+        advanceToNextCredential(previousInfo: previousInfo)
+    }
+
+    private func advanceToNextCredential(previousInfo: Jumio.Credential.Info?) {
         // following 3 lines are to work through all credential information
         // all need to be finished in order to be able to finish a workflow
         var index = credentialInformations?.firstIndex { $0.id == previousInfo?.id } ?? 0
@@ -51,24 +64,32 @@ class ControllerHandling {
     func userConsented(to consentItem: Jumio.ConsentItem) {
         controller?.userConsented(to: consentItem, decision: true)
     }
-    
+
     func retry(error: Jumio.Error) {
         controller?.retry(error: error)
     }
-    
+
     func cancel() {
         Task { [weak self] in
             await self?.controller?.cancel()
         }
     }
-    
+
     func finish() {
         controller?.finish()
     }
-    
+
     func clean() {
         controller = nil
         credentialInformations = nil
+        isLocating = false
+        hasPendingCredentialStart = false
+    }
+
+    private func startLocatingIfRequired() {
+        guard !isLocating, controller?.isLocationRequired == true else { return }
+        isLocating = true
+        controller?.startLocating(delegate: self)
     }
 }
 
@@ -79,7 +100,7 @@ extension ControllerHandling: Jumio.Controller.Delegate {
         if let consentItems = consentItems {
             delegate?.controller(consentItems: consentItems)
         }
-        
+
         // respect the order of credentials, otherwise, a logical error is thrown
         self.credentialInformations = credentialInformations.sorted(by: { $0.order < $1.order })
         
@@ -128,5 +149,20 @@ extension ControllerHandling: Jumio.Controller.Delegate {
         // or .multipleCredential: It is only allowed to have one credential active at a given point in time. You will need to
         // finish or cancel before you are able to initialize a new one.
         print(logicalError)
+    }
+}
+
+// MARK: - Jumio.Controller.LocationDelegate
+extension ControllerHandling: Jumio.Controller.LocationDelegate {
+    func location(state: Jumio.LocationState, error: Jumio.LocationError?) {
+        if case .locating = state {} else {
+            isLocating = false
+        }
+        delegate?.controller(locationStateChanged: state, error: error)
+
+        if hasPendingCredentialStart, case .finished = state {
+            hasPendingCredentialStart = false
+            advanceToNextCredential(previousInfo: nil)
+        }
     }
 }

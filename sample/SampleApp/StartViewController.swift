@@ -49,6 +49,10 @@ class StartViewController: UIViewController {
         startButton.isEnabled = true
     }
     
+    func resetStartButton() {
+        startButton.isEnabled = true
+    }
+
     func handle(consentItems: [Jumio.ConsentItem]) {
         consentTableView.isHidden = false
         needsToConsent = true

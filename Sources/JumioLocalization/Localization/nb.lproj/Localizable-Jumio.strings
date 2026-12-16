@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Bytt kameravinkel";
 "jumio_brazil_cnh_subtitle" = "For å gå videre må du kontrollere at du har lastet ned et digitalt førerkort som PDF fra den offisielle appen fra brasilianske myndigheter [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Last opp PDF av CNH Digital";
+"jumio_bsn_scan_capture_page" = "Ta bilde av siden med QR-koden";
+"jumio_bsn_scan_turn_page" = "Bla til siden med QR-koden";
 "jumio_button_cancel" = "Avbryt";
 "jumio_button_continue" = "Fortsett";
+"jumio_button_open_settings" = "Åpne innstillinger";
 "jumio_change_issuing_country" = "Endre utstedelsesland";
 "jumio_choose_file_location" = "Velg filplassering";
+"jumio_consent_given" = "Samtykke gitt";
+"jumio_consent_not_given" = "Samtykke ikke gitt";
 "jumio_current_issuing_country" = "Nåværende utstedelsesland: %@";
 "jumio_di_back_to_previous_step" = "Du vil bli sendt tilbake til forrige trinn";
 "jumio_di_choose_digital_id" = "Velg digital ID";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Bildet har refleksjoner";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Ta et bilde av baksiden på dokumentet";
 "jumio_error_instant_feedback_missing_back_title" = "Baksiden av dokumentet mangler";
+"jumio_error_instant_feedback_missing_barcode_title" = "Sørg for at hele strekkoden er synlig, skarp og fri for gjenskinn.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Ta et bilde av forsiden av dokumentet";
 "jumio_error_instant_feedback_missing_front_title" = "Forsiden av dokumentet mangler";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Bildet av dokumentet ditt viser ikke detaljene som kreves for bekreftelse";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "For lyst";
 "jumio_face_reject_title_too_dark" = "For mørkt";
 "jumio_face_reject_title_too_much_movement" = "For mye bevegelse";
+"jumio_geolocation_determine_your_current_location" = "Vi må fastslå din nåværende posisjon for bekreftelsesformål.";
+"jumio_geolocation_error_header" = "Tillat posisjonstilgang";
+"jumio_geolocation_loaders" = "Vi må fastslå din nåværende posisjon for verifiseringsformål...";
+"jumio_geolocation_settings" = "For å fortsette bekreftelsen, åpne appinnstillingene og tillat posisjonstilgang";
 "jumio_id_confirm_button_confirm" = "Bekreft";
 "jumio_id_confirm_paragraph" = "Forsikre deg om at detaljene er godt synlige og lesbare";
 "jumio_id_confirm_title" = "Bekreft bildet ditt";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Fanget";
 "jumio_id_scan_prompt_center_id" = "Midtstill dokumentet";
 "jumio_id_scan_prompt_flip_to_back" = "Snu til baksiden";
+"jumio_id_scan_prompt_hold_parallel" = "Hold ID-en parallelt";
 "jumio_id_scan_prompt_hold_still" = "Hold i ro...";
 "jumio_id_scan_prompt_hold_straight" = "Hold rett";
 "jumio_id_scan_prompt_move_closer" = "Flytt nærmere";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Prøv igjen";
 "jumio_id_scan_tips_focusing" = "Forsikre deg om at bildet er i fokus";
 "jumio_id_scan_tips_glare" = "Unngå refleksjoner og gjenskinn";
+"jumio_id_scan_tips_hold_parallel" = "Hold ID-en din parallelt med kameraet";
 "jumio_id_scan_tips_lighting" = "Ikke ta bilde i mørket";
 "jumio_id_scan_tips_placing" = "Plasser ID-en på et flatt underlag";
 "jumio_id_scan_tips_title" = "Tips";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Velg ID-type";
 "jumio_selfiedone_ID_Found" = "ID funnet";
 "jumio_selfiedone_continue" = "Fortsett";
-"jumio_selfiedone_faster_verification_subtitle" = "Hvis du allerede har bekreftet identiteten din hos en av kundene våre, kan vi kanskje bruke et ID-dokument du tidligere har sendt inn.";
+"jumio_selfiedone_faster_verification_subtitle" = "Hvis du allerede har bekreftet identiteten din ved hjelp av Jumio, kan vi kanskje bruke et ID-dokument du tidligere har sendt inn.";
 "jumio_selfiedone_faster_verification_title" = "Velg raskere verifisering";
 "jumio_selfiedone_no_scan_id_manually_button" = "Nei, skann ID manuelt";
 "jumio_selfiedone_scan_ID_manually" = "Skann ID manuelt";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Byttet til kameraet på baksiden";
 "jumio_switched_to_front_camera" = "Byttet til frontkamera";
 "jumio_try_again" = "Vennligst prøv igjen";
+"jumio_voiceover_instruction_numbering" = "%li av %li";

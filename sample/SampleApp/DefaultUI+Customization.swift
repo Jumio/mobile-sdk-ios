@@ -66,6 +66,8 @@ extension DefaultUI {
         customTheme.scanView.darkForeground = Jumio.Theme.Value(.red)
         customTheme.scanView.background = Jumio.Theme.Value(.lightGray)
         customTheme.scanView.shutter = Jumio.Theme.Value(.purple)
+        customTheme.scanView.loadingbarBackground = Jumio.Theme.Value(.yellow)
+        customTheme.scanView.loadingbarForeground = Jumio.Theme.Value(.purple)
         
         // Search Bubble
         customTheme.searchBubble.background = Jumio.Theme.Value(.yellow)

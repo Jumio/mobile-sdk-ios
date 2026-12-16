@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "카메라 전환";
 "jumio_brazil_cnh_subtitle" = "업로드하려면 정부 공식 신청서 [({Carteira Digital de Trânsito})]에서 디지털 운전면허증 PDF를 다운로드했는지 확인하세요";
 "jumio_brazil_cnh_upload_button" = "CNH Digital PDF 업로드";
+"jumio_bsn_scan_capture_page" = "QR 코드가 있는 페이지 촬영";
+"jumio_bsn_scan_turn_page" = "QR 코드가 있는 페이지로 넘겨주세요";
 "jumio_button_cancel" = "취소";
 "jumio_button_continue" = "계속";
+"jumio_button_open_settings" = "설정 열기";
 "jumio_change_issuing_country" = "발급 국가 변경";
 "jumio_choose_file_location" = "파일 위치 선택";
+"jumio_consent_given" = "동의 제공됨";
+"jumio_consent_not_given" = "동의하지 않음";
 "jumio_current_issuing_country" = "현재 발급 국가: %@";
 "jumio_di_back_to_previous_step" = "이전 단계로 돌아갑니다";
 "jumio_di_choose_digital_id" = "디지털 ID 선택";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "이미지에 반사가 있습니다";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "문서 뒷면 이미지를 캡처하세요";
 "jumio_error_instant_feedback_missing_back_title" = "문서 뒷면이 누락되었습니다";
+"jumio_error_instant_feedback_missing_barcode_title" = "바코드 전체가 보이고, 선명하며, 빛 반사가 없는지 확인하세요.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "문서 앞면 이미지를 캡처하세요";
 "jumio_error_instant_feedback_missing_front_title" = "문서 앞면이 누락되었습니다";
 "jumio_error_instant_feedback_missing_part_doc_title" = "본 이미지에는 인증에 필요한 세부정보가 표시되지 않습니다";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "빛이 너무 셈";
 "jumio_face_reject_title_too_dark" = "너무 어두움";
 "jumio_face_reject_title_too_much_movement" = "움직임이 너무 많음";
+"jumio_geolocation_determine_your_current_location" = "본인 인증을 위해 현재 위치를 확인해야 합니다.";
+"jumio_geolocation_error_header" = "위치 액세스 허용";
+"jumio_geolocation_loaders" = "인증 목적으로 귀하의 현재 위치를 확인해야 합니다...";
+"jumio_geolocation_settings" = "인증을 계속하려면 앱 설정을 열고 위치 액세스를 허용하세요";
 "jumio_id_confirm_button_confirm" = "확인";
 "jumio_id_confirm_paragraph" = "세부정보가 명확하게 보이고 읽을 수 있는지 확인하세요.";
 "jumio_id_confirm_title" = "사진 확인";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "캡처됨";
 "jumio_id_scan_prompt_center_id" = "문서를 중앙에 놓아주세요";
 "jumio_id_scan_prompt_flip_to_back" = "뒷면으로 뒤집으세요";
+"jumio_id_scan_prompt_hold_parallel" = "신분증을 평행하게 유지";
 "jumio_id_scan_prompt_hold_still" = "가만히 계세요...";
 "jumio_id_scan_prompt_hold_straight" = "정면 응시 후 정지";
 "jumio_id_scan_prompt_move_closer" = "가까이 이동";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "다시 시도";
 "jumio_id_scan_tips_focusing" = "사진 초점이 맞춰져 있는지 확인하세요";
 "jumio_id_scan_tips_glare" = "반사와 빛을 피하세요";
+"jumio_id_scan_tips_hold_parallel" = "신분증을 카메라와 평행하게 유지하세요";
 "jumio_id_scan_tips_lighting" = "어두운 곳에서 사진을 찍지 마세요";
 "jumio_id_scan_tips_placing" = "평평한 곳에 신분증을 놓아주세요";
 "jumio_id_scan_tips_title" = "팁";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "신분증 유형 선택";
 "jumio_selfiedone_ID_Found" = "신분증이 인식되었습니다";
 "jumio_selfiedone_continue" = "계속";
-"jumio_selfiedone_faster_verification_subtitle" = "이미 당사 고객 중 한 곳을 통해 신원 확인을 완료하신 경우, 고객님이 이전에 제공하신 신분증을 사용할 수도 있습니다.";
+"jumio_selfiedone_faster_verification_subtitle" = "Jumio를 사용하여 이미 신원 확인을 완료하신 경우, 고객님이 이전에 제공하신 신분증을 사용할 수도 있습니다.";
 "jumio_selfiedone_faster_verification_title" = "더 빠른 인증 선택";
 "jumio_selfiedone_no_scan_id_manually_button" = "아니요, 신분증 수동 스캔";
 "jumio_selfiedone_scan_ID_manually" = "수동으로 ID 스캔";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "후면 카메라로 전환됨";
 "jumio_switched_to_front_camera" = "전면 카메라로 전환됨";
 "jumio_try_again" = "다시 시도하세요";
+"jumio_voiceover_instruction_numbering" = "%li / %li";

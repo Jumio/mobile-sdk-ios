@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "تبديل الكاميرا";
 "jumio_brazil_cnh_subtitle" = "للمتابعة في التحميل، تأكد من تنزيل نسخة PDF من رخصة القيادة الرقمية من تطبيق الحكومة الرسمي [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "تحميل ملف CNH Digital بتنسيق PDF";
+"jumio_bsn_scan_capture_page" = "التقط صورة للصفحة التي تحتوي على رمز QR";
+"jumio_bsn_scan_turn_page" = "اقلب إلى الصفحة التي تحتوي على رمز QR";
 "jumio_button_cancel" = "إلغاء";
 "jumio_button_continue" = "متابعة";
+"jumio_button_open_settings" = "فتح الإعدادات";
 "jumio_change_issuing_country" = "تغيير بلد الإصدار";
 "jumio_choose_file_location" = "اختر موقع الملف";
+"jumio_consent_given" = "تم منح الموافقة";
+"jumio_consent_not_given" = "لم يتم منح الموافقة";
 "jumio_current_issuing_country" = "بلد الإصدار الحالي: %@";
 "jumio_di_back_to_previous_step" = "ستتم إعادتك إلى الخطوة السابقة";
 "jumio_di_choose_digital_id" = "اختر هوية رقمية";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "الصورة بها انعكاسات";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "التقط صورة للجانب الخلفي من المستند";
 "jumio_error_instant_feedback_missing_back_title" = "الجانب الخلفي من المستند مفقود";
+"jumio_error_instant_feedback_missing_barcode_title" = "تأكد من أن الرمز الشريطي بالكامل مرئي وواضح وخالٍ من الوهج.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "التقط صورة للجانب الأمامي من المستند";
 "jumio_error_instant_feedback_missing_front_title" = "الجانب الأمامي من المستند مفقود";
 "jumio_error_instant_feedback_missing_part_doc_title" = "لا تُظهر صورة مستندك التفاصيل المطلوبة للتحقق";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "مُضاءة للغاية";
 "jumio_face_reject_title_too_dark" = "مظلمة للغاية";
 "jumio_face_reject_title_too_much_movement" = "حركة كثيرة للغاية";
+"jumio_geolocation_determine_your_current_location" = "نحتاج إلى تحديد موقعك الحالي لأغراض التحقق.";
+"jumio_geolocation_error_header" = "السماح بالوصول إلى الموقع";
+"jumio_geolocation_loaders" = "نحتاج إلى تحديد موقعك الحالي لأغراض التحقق...";
+"jumio_geolocation_settings" = "لمتابعة التحقق، افتح إعدادات التطبيق واسمح بالوصول إلى الموقع";
 "jumio_id_confirm_button_confirm" = "تأكيد";
 "jumio_id_confirm_paragraph" = "تأكد من أن التفاصيل مرئية بوضوح ويمكن قراءتها";
 "jumio_id_confirm_title" = "تأكيد صورتك";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "تم التقاطه";
 "jumio_id_scan_prompt_center_id" = "اجعل المستند في الوسط";
 "jumio_id_scan_prompt_flip_to_back" = "اقلبه إلى الجانب الخلفي";
+"jumio_id_scan_prompt_hold_parallel" = "أبقِ الهوية موازية";
 "jumio_id_scan_prompt_hold_still" = "اثبت في مكانك...";
 "jumio_id_scan_prompt_hold_straight" = "حافظ على استقامتك";
 "jumio_id_scan_prompt_move_closer" = "اقترب";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "حاول مجددًا";
 "jumio_id_scan_tips_focusing" = "تأكد من أن الصورة في بؤرة التركيز";
 "jumio_id_scan_tips_glare" = "تجنب الانعكاسات والوهج";
+"jumio_id_scan_tips_hold_parallel" = "اجعل هويتك موازية للكاميرا";
 "jumio_id_scan_tips_lighting" = "لا تلتقط الصورة في الظلام";
 "jumio_id_scan_tips_placing" = "ضع مستند هويتك على سطح مستوٍ";
 "jumio_id_scan_tips_title" = "نصائح";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "حدد نوع الهوية";
 "jumio_selfiedone_ID_Found" = "تم العثور على بطاقة الهوية";
 "jumio_selfiedone_continue" = "متابعة";
-"jumio_selfiedone_faster_verification_subtitle" = "إذا كنت قد تحققت بالفعل من هويتك لدى أحد عملائنا، فقد نتمكن من استخدام مستند هوية قدمته مسبقًا.";
+"jumio_selfiedone_faster_verification_subtitle" = "إذا كنت قد تحققت بالفعل من هويتك باستخدام Jumio، فقد نتمكن من استخدام مستند هويتك الذي قدمته مسبقًا.";
 "jumio_selfiedone_faster_verification_title" = "اختر التحقق الأسرع";
 "jumio_selfiedone_no_scan_id_manually_button" = "لا، امسح بطاقة الهوية يدويًا";
 "jumio_selfiedone_scan_ID_manually" = "مسح بطاقة الهوية يدويًا";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "تم التبديل إلى الكاميرا الخلفية";
 "jumio_switched_to_front_camera" = "تم التبديل إلى الكاميرا الأمامية";
 "jumio_try_again" = "حاول مرة اخرى";
+"jumio_voiceover_instruction_numbering" = "%li من %li";

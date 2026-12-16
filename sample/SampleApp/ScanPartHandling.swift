@@ -189,6 +189,8 @@ extension ScanPartHandling: Jumio.Scan.Part.Delegate {
             print("deprecated scan update, will be removed in a future version")
         case .cameraAvailable:
             print("camera available")
+        case .extractionProgress(let value):
+            print("extraction progress: \(value)")
         @unknown default:
             print("got unknown scan update", update)
         }

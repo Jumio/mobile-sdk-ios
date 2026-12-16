@@ -119,11 +119,11 @@ The following table shows a range of different product configurations with the f
 
 | Product Configuration |  Size   |            Modules             |
 | :-------------------- | :-----: | :----------------------------: |
-| Core                  | 2.94 MB |              base              |
-| Core + NFC            | 3.37 MB |           base, nfc            |
-| Core + DefaultUI      | 4.27 MB |       base, defaultUI          |
-| Core + Liveness       | 4.81 MB |        base, liveness          |
-| Core + all            | 6.58 MB | base, nfc, defaultUI, liveness |
+| Core                  | 2.54 MB |              base              |
+| Core + NFC            | 3.02 MB |           base, nfc            |
+| Core + DefaultUI      | 3.73 MB |       base, defaultUI          |
+| Core + Liveness       | 4.15 MB |        base, liveness          |
+| Core + all            | 5.82 MB | base, nfc, defaultUI, liveness |
 
 In case you use a combination of these products, make sure to add frameworks only once to your app and that those frameworks are linked and embedded in your Xcode project.
 
@@ -160,8 +160,6 @@ The variable [`isShutterEnabled`](https://jumio.github.io/mobile-sdk-ios/Jumio/C
 Our SDK supports localization for different languages and cultures. All label texts and button titles can be changed and localized using the `Localizable-Jumio.strings` file. Just adapt the values to your required language, add it to your app or framework project and mark it as Localizable.
 
 This way, when upgrading our SDK to a newer version your localization file won't be overwritten. Make sure, that the content of this localization file is up to date after an SDK update. If you're having issues with Localization, please refer to our [Known Issues](known_issues.md#language-localization-issues)
-
-⚠️&nbsp;__Note:__ If using CocoaPods, the original file is located under `/Pods/Jumio/Localization`.
 
 Currently, the following languages are automatically supported for your convenience: [supported languages](../README.md#language-localization)
 

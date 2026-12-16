@@ -13,10 +13,15 @@
 "jumio_accessibility_scan_switch_camera" = "Εναλλαγή κάμερας";
 "jumio_brazil_cnh_subtitle" = "Για να προχωρήσετε στη μεταφόρτωση, βεβαιωθείτε ότι έχετε πραγματοποιήσει λήψη ψηφιακής άδειας οδήγησης σε PDF από την επίσημη κρατική εφαρμογή [({Carteira Digital de Trânsito})]";
 "jumio_brazil_cnh_upload_button" = "Μεταφόρτωση CNH Digital PDF";
+"jumio_bsn_scan_capture_page" = "Τραβήξτε φωτογραφία τη σελίδα με τον κωδικό QR";
+"jumio_bsn_scan_turn_page" = "Γυρίστε στη σελίδα με τον κωδικό QR";
 "jumio_button_cancel" = "Ακύρωση";
 "jumio_button_continue" = "Συνέχεια";
+"jumio_button_open_settings" = "Άνοιγμα ρυθμίσεων";
 "jumio_change_issuing_country" = "Αλλαγή χώρας έκδοσης";
 "jumio_choose_file_location" = "Επιλέξτε τη θέση του αρχείου";
+"jumio_consent_given" = "Δόθηκε συγκατάθεση";
+"jumio_consent_not_given" = "Δεν δόθηκε συγκατάθεση";
 "jumio_current_issuing_country" = "Τρέχουσα χώρα έκδοσης: %@";
 "jumio_di_back_to_previous_step" = "Θα επιστρέψετε στο προηγούμενο βήμα";
 "jumio_di_choose_digital_id" = "Επιλέξτε Ψηφιακό ID";
@@ -85,6 +90,7 @@
 "jumio_error_instant_feedback_glare_title" = "Η εικόνα έχει αντανακλάσεις";
 "jumio_error_instant_feedback_missing_back_tip_back_side_doc" = "Κάντε λήψη του πίσω μέρους του εγγράφου";
 "jumio_error_instant_feedback_missing_back_title" = "Το πίσω μέρος του εγγράφου σας λείπει";
+"jumio_error_instant_feedback_missing_barcode_title" = "Βεβαιωθείτε ότι ολόκληρο το barcode είναι ορατό, καθαρό και χωρίς αντανακλάσεις.";
 "jumio_error_instant_feedback_missing_front_tip_front_side_doc" = "Κάντε λήψη του μπροστινού μέρους του εγγράφου σας";
 "jumio_error_instant_feedback_missing_front_title" = "Το μπροστινό μέρος του εγγράφου σας λείπει";
 "jumio_error_instant_feedback_missing_part_doc_title" = "Η εικόνα του εγγράφου σας δεν εμφανίζει τις λεπτομέρειες της ταυτότητάς σας που απαιτούνται για επαλήθευση";
@@ -119,6 +125,10 @@
 "jumio_face_reject_title_too_bright" = "Είναι πολύ φωτεινά";
 "jumio_face_reject_title_too_dark" = "Είναι πολύ σκοτεινά";
 "jumio_face_reject_title_too_much_movement" = "Υπάρχει πολλή κίνηση";
+"jumio_geolocation_determine_your_current_location" = "Πρέπει να προσδιορίσουμε την τρέχουσα τοποθεσία σας για σκοπούς επαλήθευσης.";
+"jumio_geolocation_error_header" = "Επιτρέψτε την πρόσβαση στην τοποθεσία";
+"jumio_geolocation_loaders" = "Πρέπει να προσδιορίσουμε την τρέχουσα τοποθεσία σας για σκοπούς επαλήθευσης...";
+"jumio_geolocation_settings" = "Για να συνεχίσετε την επαλήθευση, ανοίξτε τις ρυθμίσεις της εφαρμογής σας και επιτρέψτε την πρόσβαση στην τοποθεσία";
 "jumio_id_confirm_button_confirm" = "Επιβεβαίωση";
 "jumio_id_confirm_paragraph" = "Βεβαιωθείτε ότι όλα τα στοιχεία φαίνονται καθαρά και είναι ευανάγνωστα";
 "jumio_id_confirm_title" = "Επιβεβαίωση της φωτογραφίας σας";
@@ -136,6 +146,7 @@
 "jumio_id_scan_prompt_captured" = "Καταγράφηκε";
 "jumio_id_scan_prompt_center_id" = "Κεντράρετε το έγγραφό σας";
 "jumio_id_scan_prompt_flip_to_back" = "Γυρίστε στην ΠΙΣΩ όψη";
+"jumio_id_scan_prompt_hold_parallel" = "Κρατήστε το έγγραφο παράλληλα";
 "jumio_id_scan_prompt_hold_still" = "Μείνετε ακίνητοι…";
 "jumio_id_scan_prompt_hold_straight" = "Κρατήστε ίσιο τον κορμό σας";
 "jumio_id_scan_prompt_move_closer" = "Ελάτε πιο κοντά";
@@ -149,6 +160,7 @@
 "jumio_id_scan_tips_button_retry" = "Δοκιμάστε ξανά";
 "jumio_id_scan_tips_focusing" = "Βεβαιωθείτε ότι η φωτογραφία είναι εστιασμένη";
 "jumio_id_scan_tips_glare" = "Αποφύγετε τις αντανακλάσεις και το έντονο φως";
+"jumio_id_scan_tips_hold_parallel" = "Κρατήστε την ταυτότητά σας παράλληλα με την κάμερα";
 "jumio_id_scan_tips_lighting" = "Μην τραβήξετε τη φωτογραφία στο σκοτάδι";
 "jumio_id_scan_tips_placing" = "Τοποθετήστε την ταυτότητα σε επίπεδη επιφάνεια";
 "jumio_id_scan_tips_title" = "Συμβουλές";
@@ -212,7 +224,7 @@
 "jumio_select_id_type" = "Επιλέξτε τύπο εγγράφου ταυτοποίησης";
 "jumio_selfiedone_ID_Found" = "Βρέθηκε έγγραφο ταυτοποίησης";
 "jumio_selfiedone_continue" = "Συνέχεια";
-"jumio_selfiedone_faster_verification_subtitle" = "Εάν έχετε ήδη επαληθεύσει την ταυτότητά σας σε κάποιον από τους πελάτες μας, ενδέχεται να μπορέσουμε να χρησιμοποιήσουμε ένα έγγραφο ταυτοποίησης που έχετε παράσχει προηγουμένως.";
+"jumio_selfiedone_faster_verification_subtitle" = "Εάν έχετε ήδη επαληθεύσει την ταυτότητά σας χρησιμοποιώντας το Jumio, ενδέχεται να μπορέσουμε να χρησιμοποιήσουμε ένα έγγραφο ταυτοποίησης που έχετε παράσχει προηγουμένως.";
 "jumio_selfiedone_faster_verification_title" = "Επιλέξτε ταχύτερη επαλήθευση";
 "jumio_selfiedone_no_scan_id_manually_button" = "Όχι, μη αυτόματη σάρωση ταυτότητας";
 "jumio_selfiedone_scan_ID_manually" = "Σάρωση ταυτότητας με μη αυτόματο τρόπο";
@@ -231,3 +243,4 @@
 "jumio_switched_to_back_camera" = "Έγινε εναλλαγή στην πίσω κάμερα";
 "jumio_switched_to_front_camera" = "Έγινε εναλλαγή στην μπροστινή κάμερα";
 "jumio_try_again" = "Δοκιμάστε ξανά";
+"jumio_voiceover_instruction_numbering" = "%li από %li";
